@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T09:00:01-05:00",
+ "updated": "2026-11-28T17:00:01-05:00",
  "edition": "Pre-game",
  "teams": {
   "BOS": {
@@ -64,7 +64,7 @@
     }
    ],
    "injuries": [
-    "David Pastrnak (day-to-day)",
+    "David Pastrnak (out)",
     "James Hagens (back, IR)"
    ]
   },
@@ -77,6 +77,13 @@
      "summary": "Toronto Maple Leafs (10-14-3, in the Atlantic Division) vs. Pittsburgh Penguins (8-15-2, in the Metropolitan Division)",
      "source": "ESPN",
      "url": "http://www.espn.com/nhl/preview?gameId=401892815",
+     "date": "2026-11-28"
+    },
+    {
+     "title": "Maple Leafs' Chris Tanev injured in collision vs. Bruins, placed on IR",
+     "summary": "Chris Tanev required help to get off the ice after a collision with Bruins forward Mark Kastelic three minutes into the second period.",
+     "source": "ESPN",
+     "url": "https://www.espn.com/nhl/story/_/id/50622164/maple-leafs-place-chris-tanev-injured-reserve",
      "date": "2026-11-28"
     },
     {
@@ -120,24 +127,17 @@
      "source": "ESPN",
      "url": "http://www.espn.com/nhl/recap?gameId=401892759",
      "date": "2026-11-22"
-    },
-    {
-     "title": "Auston Matthews 'embarrassed' as Leafs blow another lead in loss to Columbus",
-     "summary": "Auston Matthews says the Maple Leafs \"should be embarrassed\" after two goals in less than a minute against the Blue Jackets doomed Toronto to another loss.",
-     "source": "ESPN",
-     "url": "https://www.espn.com/nhl/story/_/id/50561684/auston-matthews-maple-leafs-winless-streak-inexcusable",
-     "date": "2026-11-22"
     }
    ],
    "injuries": [
-    "Chris Tanev (out)",
-    "Dakota Joshua (out)",
-    "Jack Roslovic (upper body, out)",
+    "Jack Roslovic (upper body, day-to-day)",
+    "Chris Tanev (lower body, IR)",
     "Cole McWard (lower body, IR)",
-    "Nick Blankenburg (upper body, IR)",
     "Miles Wood (undisclosed, IR)",
     "Marshall Rifai (IR)",
-    "Max Domi (back, IR)"
+    "Max Domi (back, IR)",
+    "Cade Webber (IR)",
+    "Elvis Merzlikins (IR)"
    ]
   },
   "ANA": {
@@ -202,9 +202,9 @@
     }
    ],
    "injuries": [
+    "A.J. Greer (upper body, IR)",
     "Leo Carlsson (IR)",
-    "Ryan Poehling (knee, IR)",
-    "A.J. Greer (upper body, IR)"
+    "Ryan Poehling (IR)"
    ]
   },
   "BUF": {
@@ -269,9 +269,9 @@
     }
    ],
    "injuries": [
+    "Zach Benson (day-to-day)",
     "Noah Ostlund (undisclosed, IR)",
     "Tyson Kozak (IR)",
-    "Zach Benson (upper body, out)",
     "Konsta Helenius (IR)",
     "Matt Grzelcyk (lower body, IR)"
    ]
@@ -338,7 +338,7 @@
     }
    ],
    "injuries": [
-    "Nikolaj Ehlers (day-to-day)",
+    "Nikolaj Ehlers (out)",
     "K'Andre Miller (dtd)"
    ]
   },
@@ -404,7 +404,7 @@
     }
    ],
    "injuries": [
-    "Denton Mateychuk (out)",
+    "Denton Mateychuk (day-to-day)",
     "Conor Garland (IR)",
     "Mathieu Olivier (out)"
    ]
@@ -471,7 +471,7 @@
     }
    ],
    "injuries": [
-    "Martin Pospisil (upper body, out)",
+    "Brennan Othmann (upper body, out)",
     "Jonathan Huberdeau (hip, IR)",
     "Kevin Bahl (IR)"
    ]
@@ -538,12 +538,12 @@
     }
    ],
    "injuries": [
-    "Jordan Greenway (day-to-day)",
-    "Tyler Bertuzzi (out)",
+    "Jordan Greenway (upper body, day-to-day)",
+    "Tyler Bertuzzi (illness, day-to-day)",
     "Patrick Kane (foot, IR)",
     "Connor Bedard (IR)",
-    "Wyatt Kaiser (upper body, suspension)",
-    "Bowen Byram (upper body, IR)"
+    "Bowen Byram (upper body, IR)",
+    "Wyatt Kaiser (out)"
    ]
   },
   "COL": {
@@ -609,8 +609,8 @@
    ],
    "injuries": [
     "Martin Necas (out)",
+    "Nathan MacKinnon (lower body, IR)",
     "Gavin Brindley (IR)",
-    "Nathan MacKinnon (lower body, out)",
     "Josh Manson (IR)",
     "Zachary L'Heureux (IR)"
    ]
@@ -744,7 +744,7 @@
     }
    ],
    "injuries": [
-    "William Wallinder (out)",
+    "William Wallinder (day-to-day)",
     "Sam Montembeault (lower body, IR)",
     "Simon Edvinsson (contract dispute, IR)"
    ]
@@ -881,7 +881,7 @@
     }
    ],
    "injuries": [
-    "Garnet Hathaway (out)",
+    "Garnet Hathaway (lower body, out)",
     "Jonah Gadjovich (neck, IR)"
    ]
   },
@@ -1013,8 +1013,8 @@
     }
    ],
    "injuries": [
-    "Quinn Hughes (upper body, IR)",
-    "Olli Maatta (IR)"
+    "Olli Maatta (upper body, IR)",
+    "Quinn Hughes (upper body, IR)"
    ]
   },
   "MTL": {
@@ -1149,7 +1149,7 @@
     }
    ],
    "injuries": [
-    "Declan Chisholm (illness, out)",
+    "Declan Chisholm (day-to-day)",
     "Brenden Dillon (suspension)",
     "Anthony Mantha (neck, IR)",
     "Johnathan Kovacevic (ankle, IR)",
@@ -1488,9 +1488,8 @@
     }
    ],
    "injuries": [
-    "Owen Tippett (out)",
-    "Nikita Grebenkin (back, IR)",
-    "Matvei Michkov (out)"
+    "Owen Tippett (lower body, day-to-day)",
+    "Nikita Grebenkin (back, IR)"
    ]
   },
   "PIT": {
@@ -1555,6 +1554,7 @@
     }
    ],
    "injuries": [
+    "Rickard Rakell (out)",
     "Egor Chinakhov (IR)",
     "Bryan Rust (lower body, IR)",
     "Nick Robertson (IR)",
@@ -1624,7 +1624,7 @@
     }
    ],
    "injuries": [
-    "Philipp Grubauer (day-to-day)",
+    "Philipp Grubauer (IR)",
     "Jake O'Brien (lower body, IR)",
     "Jared McCann (lower body, IR)",
     "Curtis Douglas (IR)"
@@ -1830,8 +1830,9 @@
     }
    ],
    "injuries": [
+    "Brandon Hagel (out)",
+    "Erik Cernak (day-to-day)",
     "Victor Hedman (undisclosed, day-to-day)",
-    "Erik Cernak (illness, out)",
     "Pontus Holmberg (IR)",
     "Conor Geekie (shoulder, IR)"
    ]
@@ -1968,8 +1969,8 @@
     }
    ],
    "injuries": [
+    "Elias Pettersson (upper body, IR)",
     "Filip Chytil (day-to-day)",
-    "Elias Pettersson (out)",
     "Brendan Gallagher (lower body, IR)",
     "Guillaume Brisebois (IR)",
     "Mackenzie MacEachern (IR)",
@@ -2038,8 +2039,8 @@
     }
    ],
    "injuries": [
-    "Noah Hanifin (out)",
-    "Mark Stone (dtd)"
+    "Mark Stone (out)",
+    "Noah Hanifin (out)"
    ]
   },
   "WPG": {

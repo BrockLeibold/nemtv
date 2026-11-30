@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T09:00:01-05:00",
+ "updated": "2026-11-30T17:00:02-05:00",
  "edition": "Pre-game",
  "teams": {
   "BOS": {
@@ -18,6 +18,13 @@
      "summary": "— Morgan Geekie scored a power-play goal 2:47 into overtime to lift the Boston Bruins to a 4-3 victory over the Vancouver Canucks on Sunday.",
      "source": "ESPN",
      "url": "http://www.espn.com/nhl/recap?gameId=401892824",
+     "date": "2026-11-30"
+    },
+    {
+     "title": "Bruins place top 2 scorers David Pastrnak, Elias Lindholm on injured reserve",
+     "summary": "The Bruins have placed their top two scorers -- David Pastrnak and Elias Lindholm -- on injured reserve, the team announced on Monday.",
+     "source": "ESPN",
+     "url": "https://www.espn.com/nhl/story/_/id/50646689/bruins-place-top-2-scorers-pastrnak-lindholm-injured-reserve",
      "date": "2026-11-30"
     },
     {
@@ -54,18 +61,11 @@
      "source": "ESPN",
      "url": "http://www.espn.com/nhl/recap?gameId=401892781",
      "date": "2026-11-26"
-    },
-    {
-     "title": "Elias Lindholm authors first four-goal game of career in Bruins' 7-5 victory",
-     "summary": "Veteran forward Elias Lindholm authored the first four-goal game of his NHL career, carrying the Bruins past the Washington Capitals 7-5 on Saturday, an effort in which Boston scored three times in the opening nine minutes of the second period.",
-     "source": "ESPN",
-     "url": "https://www.espn.com/nhl/story/_/id/50558265/elias-lindholm-four-goal-game-powers-bruins-capitals",
-     "date": "2026-11-22"
     }
    ],
    "injuries": [
-    "Elias Lindholm (day-to-day)",
-    "David Pastrnak (out)"
+    "Elias Lindholm (IR)",
+    "David Pastrnak (lower body, IR)"
    ]
   },
   "TOR": {
@@ -202,6 +202,7 @@
     }
    ],
    "injuries": [
+    "Laurent Brossoit (day-to-day)",
     "A.J. Greer (upper body, IR)",
     "Leo Carlsson (IR)"
    ]
@@ -268,11 +269,11 @@
     }
    ],
    "injuries": [
-    "Zach Benson (day-to-day)",
+    "Zach Benson (out)",
     "Noah Ostlund (undisclosed, IR)",
     "Tyson Kozak (IR)",
-    "Konsta Helenius (IR)",
-    "Matt Grzelcyk (lower body, IR)"
+    "Matt Grzelcyk (lower body, IR)",
+    "Konsta Helenius (IR)"
    ]
   },
   "CAR": {
@@ -337,6 +338,7 @@
     }
    ],
    "injuries": [
+    "Logan Stankoven (day-to-day)",
     "Nikolaj Ehlers (day-to-day)"
    ]
   },
@@ -402,7 +404,7 @@
     }
    ],
    "injuries": [
-    "Denton Mateychuk (day-to-day)",
+    "Denton Mateychuk (out)",
     "Conor Garland (IR)",
     "Mathieu Olivier (out)"
    ]
@@ -469,8 +471,8 @@
     }
    ],
    "injuries": [
-    "Brennan Othmann (upper body, out)",
     "Jonathan Huberdeau (hip, IR)",
+    "Brennan Othmann (upper body, out)",
     "Kevin Bahl (IR)"
    ]
   },
@@ -536,8 +538,8 @@
     }
    ],
    "injuries": [
-    "Tyler Bertuzzi (out)",
-    "Jordan Greenway (out)",
+    "Tyler Bertuzzi (day-to-day)",
+    "Jordan Greenway (day-to-day)",
     "Patrick Kane (foot, IR)",
     "Connor Bedard (IR)",
     "Bowen Byram (upper body, IR)"
@@ -743,7 +745,7 @@
     }
    ],
    "injuries": [
-    "William Wallinder (day-to-day)",
+    "William Wallinder (out)",
     "Sam Montembeault (lower body, IR)",
     "Simon Edvinsson (contract dispute, IR)"
    ]
@@ -764,6 +766,13 @@
      "summary": "— Leon Draisaitl scored about eight seconds into overtime and the Edmonton Oilers overcame a two-goal, third-period deficit to beat the Seattle Kraken 3-2 on Saturday night and snap...",
      "source": "ESPN",
      "url": "http://www.espn.com/nhl/recap?gameId=401892822",
+     "date": "2026-11-29"
+    },
+    {
+     "title": "The Connor McDavid Scoring Tracker: Can the Oilers' superstar break 200 points?",
+     "summary": "Follow along game by game as No. 97 looks to break a benchmark that only No. 99 has done in NHL history.",
+     "source": "ESPN",
+     "url": "https://www.espn.com/nhl/story/_/id/50502384/nhl-2026-27-connor-mcdavid-scoring-200-points-stats-record-wayne-gretzky",
      "date": "2026-11-29"
     },
     {
@@ -800,17 +809,10 @@
      "source": "ESPN",
      "url": "https://www.espn.com/nhl/story/_/id/50575154/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting",
      "date": "2026-11-24"
-    },
-    {
-     "title": "Blues rally from late 3-goal deficit and beat Oilers 5-4 in shootout for 4th straight win",
-     "summary": "— The surging St. Louis Blues overcame a three-goal deficit in the final 10 minutes of regulation for the first time in franchise history and then beat the Edmonton Oilers in a shootout for a dramatic 5-4 victory on Sunday night for their fourth...",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/recap?gameId=401892770",
-     "date": "2026-11-23"
     }
    ],
    "injuries": [
-    "Colton Dach (day-to-day)",
+    "Colton Dach (out)",
     "Filip Hallander (knee, IR)",
     "Zach Hyman (out)",
     "Alec Regula (undisclosed, IR)",
@@ -1012,7 +1014,7 @@
     }
    ],
    "injuries": [
-    "Danila Yurov (upper body, out)",
+    "Danila Yurov (out)",
     "Olli Maatta (upper body, IR)",
     "Quinn Hughes (upper body, IR)"
    ]
@@ -1079,7 +1081,7 @@
     }
    ],
    "injuries": [
-    "Ivan Demidov (anke, IR)",
+    "Zack Bolduc (out)",
     "Kaiden Guhle (day-to-day)",
     "Mike Matheson (lower body, IR)",
     "Josh Anderson (lower body, IR)",
@@ -1151,14 +1153,20 @@
    "injuries": [
     "Brenden Dillon (suspension)",
     "Anthony Mantha (neck, IR)",
-    "Johnathan Kovacevic (ankle, IR)",
-    "Seamus Casey (IR)"
+    "Johnathan Kovacevic (ankle, IR)"
    ]
   },
   "NSH": {
    "headline": "The Predators beat St. Louis 3-1 at home on Saturday for their fourth straight win.",
    "game": "Next: Tue Nov 10, 10:00 PM ET at Los Angeles Kings, Crypto.com Arena (Disney+, ESPN+, HULU, SNE). Starter not announced.",
    "items": [
+    {
+     "title": "Matinpalo scores to lift Senators past Predators 3-2",
+     "summary": "— Nikolas Matinpalo scored on a tip-in with 1:23 remaining and the Ottawa Senators overcame a two-goal deficit to beat the Nashville Predators 3-2 on Monday.",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/recap?gameId=401892825",
+     "date": "2026-11-30"
+    },
     {
      "title": "Predators and Senators meet for out-of-conference matchup",
      "summary": "Ottawa Senators (17-8-3, in the Atlantic Division) vs. Nashville Predators (14-6-6, in the Central Division)",
@@ -1207,13 +1215,6 @@
      "source": "ESPN",
      "url": "http://www.espn.com/nhl/recap?gameId=401892757",
      "date": "2026-11-22"
-    },
-    {
-     "title": "Matt Boldy scores 2 goals as Wild cruise to 7-3 win over Predators",
-     "summary": "— Matt Boldy had two goals and an assist, and the Minnesota Wild scored six goals in the first 23 minutes as they cruised to their fourth straight victory, 7-3 over the Nashville Predators on Tuesday night.",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/recap?gameId=401892735",
-     "date": "2026-11-18"
     }
    ],
    "injuries": []
@@ -1349,7 +1350,6 @@
    ],
    "injuries": [
     "Gabe Perreault (lower body, IR)",
-    "Pavel Dorofeyev (lower body, IR)",
     "Oliver Bjorkstrand (upper body, IR)",
     "Alberts Smits (upper body, IR)",
     "Joe Veleno (lower body, IR)",
@@ -1362,6 +1362,13 @@
    "headline": "The Senators beat Utah 4-2 on Saturday on a late Nick Cousins goal.",
    "game": "Next: Tue Nov 10, 7:00 PM ET vs Washington Capitals, Canadian Tire Centre (MNMT, RDS2, TSN5). Starter not announced.",
    "items": [
+    {
+     "title": "Matinpalo scores to lift Senators past Predators 3-2",
+     "summary": "— Nikolas Matinpalo scored on a tip-in with 1:23 remaining and the Ottawa Senators overcame a two-goal deficit to beat the Nashville Predators 3-2 on Monday.",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/recap?gameId=401892825",
+     "date": "2026-11-30"
+    },
     {
      "title": "Predators and Senators meet for out-of-conference matchup",
      "summary": "Ottawa Senators (17-8-3, in the Atlantic Division) vs. Nashville Predators (14-6-6, in the Central Division)",
@@ -1410,13 +1417,6 @@
      "source": "ESPN",
      "url": "http://www.espn.com/nhl/recap?gameId=401892775",
      "date": "2026-11-24"
-    },
-    {
-     "title": "Stutzle's 2 goals in the 3rd period help power the Senators to a 4-2 win over the Kings",
-     "summary": "— Tim Stutzle had a three-point game that included a pair of goals in the third period, leading the Ottawa Senators to a 4-2 win over the Los Angeles Kings on Saturday night.",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/recap?gameId=401892761",
-     "date": "2026-11-22"
     }
    ],
    "injuries": [
@@ -1487,7 +1487,6 @@
    ],
    "injuries": [
     "Owen Tippett (day-to-day)",
-    "Matvei Michkov (day-to-day)",
     "Nikita Grebenkin (back, IR)"
    ]
   },
@@ -1495,6 +1494,13 @@
    "headline": "The Penguins (6-9-2) play at Anaheim on the second night of a back-to-back after a 5-2 win in Los Angeles ended a four-game skid.",
    "game": "Next: Sun Nov 08, 8:00 PM ET at Anaheim, Honda Center (Prime Video, SN, SN-PIT). Expected starter: Arturs Silovs.",
    "items": [
+    {
+     "title": "Penguins put Andrei Kuzmenko on waivers",
+     "summary": "Penguins place forward Andrei Kuzmenko on waivers just over two months after father was killed in bear attack.",
+     "source": "ESPN",
+     "url": "https://www.espn.com/nhl/story/_/id/50647233/penguins-put-andrei-kuzmenko-waivers",
+     "date": "2026-11-30"
+    },
     {
      "title": "Penguins host the Blue Jackets after overtime victory",
      "summary": "Columbus Blue Jackets (9-14-1, in the Metropolitan Division) vs. Pittsburgh Penguins (9-15-2, in the Metropolitan Division)",
@@ -1543,19 +1549,11 @@
      "source": "ESPN",
      "url": "http://www.espn.com/nhl/recap?gameId=401892771",
      "date": "2026-11-23"
-    },
-    {
-     "title": "Struble and Marchessault lead the Predators to a 4-3 win over the Penguins",
-     "summary": "— Jayden Struble and Jonathan Marchessault each had a goal and an assist to lead the Nashville Predators to a 4-3 victory over the Pittsburgh Penguins on Saturday.",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/recap?gameId=401892757",
-     "date": "2026-11-22"
     }
    ],
    "injuries": [
-    "Rickard Rakell (day-to-day)",
+    "Rickard Rakell (lower body, day-to-day)",
     "Egor Chinakhov (IR)",
-    "Bryan Rust (lower body, IR)",
     "Nick Robertson (IR)",
     "Elmer Soderblom (upper body, IR)",
     "Ryan Graves (lower body, IR)"
@@ -1623,8 +1621,8 @@
     }
    ],
    "injuries": [
-    "Bobby McMann (day-to-day)",
-    "Berkly Catton (day-to-day)",
+    "Bobby McMann (IR)",
+    "Berkly Catton (IR)",
     "Philipp Grubauer (IR)",
     "Jake O'Brien (lower body, IR)",
     "Jared McCann (lower body, IR)",
@@ -1693,7 +1691,7 @@
     }
    ],
    "injuries": [
-    "Jacob Trouba (day-to-day)",
+    "Jacob Trouba (lower body, day-to-day)",
     "Kiefer Sherwood (upper body, IR)",
     "Igor Chernyshov (upper body, IR)",
     "Quentin Musty (upper body, IR)",
@@ -1901,13 +1899,14 @@
     }
    ],
    "injuries": [
-    "Mikhail Sergachev (day-to-day)",
+    "Mikhail Sergachev (lower body, out)",
+    "Daniil But (out)",
+    "Logan Cooley (out)",
     "Michael Carcone (IR)",
     "John Marino (upper body, IR)",
     "Nick Schmaltz (IR)",
     "Nate Schmidt (upper body, IR)",
-    "Maveric Lamoureux (IR)",
-    "Artem Duda (IR)"
+    "Maveric Lamoureux (IR)"
    ]
   },
   "VAN": {
@@ -1972,8 +1971,8 @@
     }
    ],
    "injuries": [
+    "Filip Chytil (IR)",
     "Elias N. Pettersson (day-to-day)",
-    "Filip Chytil (out)",
     "Elias Pettersson (upper body, IR)",
     "Brendan Gallagher (lower body, IR)",
     "Guillaume Brisebois (IR)",
@@ -2044,8 +2043,8 @@
     }
    ],
    "injuries": [
-    "Mark Stone (day-to-day)",
-    "Noah Hanifin (out)"
+    "Noah Hanifin (out)",
+    "Mark Stone (dtd)"
    ]
   },
   "WPG": {
@@ -2110,7 +2109,6 @@
     }
    ],
    "injuries": [
-    "Josh Morrissey (day-to-day)",
     "Dylan DeMelo (lower body, IR)",
     "Isak Rosen (IR)",
     "Vladislav Namestnikov (IR)",
@@ -2179,7 +2177,7 @@
     }
    ],
    "injuries": [
-    "Jakob Chychrun (day-to-day)",
+    "Jakob Chychrun (upper body, IR)",
     "Jordan Kyrou (upper body, IR)",
     "Rasmus Sandin (knee, IR)"
    ]

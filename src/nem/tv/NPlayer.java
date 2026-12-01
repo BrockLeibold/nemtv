@@ -37,7 +37,7 @@ final class NPlayer {
     MediaItem.Builder b = new MediaItem.Builder().setUri(u);
     if (u.toLowerCase().contains("m3u8")) b.setMimeType(MimeTypes.APPLICATION_M3U8);
     p.setMediaItem(b.build()); p.prepare(); p.setPlayWhenReady(true);
-    sv.setVisibility(View.VISIBLE); layout();
+    sv.setVisibility(View.VISIBLE); sv.setKeepScreenOn(true); layout(); // native video: keep the TV awake (the WebView <video> used to do this)
   }
 
   private void build() {
@@ -101,14 +101,14 @@ final class NPlayer {
     if (s == sv) return;
     if (p != null) p.clearVideoSurfaceView(sv);
     sv.setScaleX(1f); sv.setScaleY(1f); sv = s;
-    if (p != null) { p.setVideoSurfaceView(s); s.setVisibility(View.VISIBLE); }
+    if (p != null) { p.setVideoSurfaceView(s); s.setVisibility(View.VISIBLE); s.setKeepScreenOn(true); }
     s.setScaleX(zoom); s.setScaleY(zoom);
   }
 
   void zoom(int pct) { zoom = pct / 100f; sv.setScaleX(zoom); sv.setScaleY(zoom); }
 
   /** Close the stream (user left the player). */
-  void stop() { url = null; release(); sv.setVisibility(View.GONE); }
+  void stop() { url = null; release(); sv.setKeepScreenOn(false); sv.setVisibility(View.GONE); }
 
   /** App went to the background: free the decoder, remember the stream. */
   void release() { if (p != null) { p.release(); p = null; ts = null; } }

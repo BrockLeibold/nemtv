@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T09:00:01-05:00",
+ "updated": "2026-12-02T17:00:01-05:00",
  "edition": "Pre-game",
  "teams": {
   "BOS": {
@@ -203,8 +203,8 @@
     }
    ],
    "injuries": [
+    "Roger McQueen (day-to-day)",
     "Leo Carlsson (upper body, IR)",
-    "Roger McQueen (out)",
     "A.J. Greer (upper body, IR)"
    ]
   },
@@ -270,7 +270,7 @@
     }
    ],
    "injuries": [
-    "Zach Benson (upper body, out)",
+    "Zach Benson (day-to-day)",
     "Noah Ostlund (undisclosed, IR)",
     "Tyson Kozak (IR)",
     "Matt Grzelcyk (lower body, IR)"
@@ -339,7 +339,7 @@
    ],
    "injuries": [
     "Nikolaj Ehlers (day-to-day)",
-    "Logan Stankoven (day-to-day)"
+    "Logan Stankoven (dtd)"
    ]
   },
   "CBJ": {
@@ -404,7 +404,7 @@
     }
    ],
    "injuries": [
-    "Denton Mateychuk (day-to-day)",
+    "Denton Mateychuk (out)",
     "Conor Garland (IR)",
     "Mathieu Olivier (out)"
    ]
@@ -471,8 +471,8 @@
     }
    ],
    "injuries": [
+    "Brennan Othmann (day-to-day)",
     "Jonathan Huberdeau (undisclosed, IR)",
-    "Brennan Othmann (upper body, out)",
     "Kevin Bahl (IR)"
    ]
   },
@@ -538,7 +538,7 @@
     }
    ],
    "injuries": [
-    "Tyler Bertuzzi (day-to-day)",
+    "Tyler Bertuzzi (illness, day-to-day)",
     "Patrick Kane (foot, IR)",
     "Connor Bedard (IR)",
     "Bowen Byram (upper body, IR)"
@@ -560,6 +560,13 @@
      "summary": "— Cale Makar had two goals, including a late empty-netter, Gabriel Landeskog had a goal and two assists, and the Colorado Avalanche extended their season-best win streak to five games with a 6-3 victory over the Boston Bruins on Tuesday night.",
      "source": "ESPN",
      "url": "http://www.espn.com/nhl/recap?gameId=401892835",
+     "date": "2026-12-02"
+    },
+    {
+     "title": "Most consecutive games played in MLB, NFL, NBA, NHL",
+     "summary": "Brent Burns has 1,000+ consecutive games played. Find out who else has played the most games in a row across other major leagues.",
+     "source": "ESPN",
+     "url": "https://www.espn.com/mlb/story/_/id/47539505/most-consecutive-games-played-mlb-nfl-nba-nhl",
      "date": "2026-12-02"
     },
     {
@@ -595,13 +602,6 @@
      "summary": "Colorado Avalanche (14-7-3, in the Central Division) vs. Minnesota Wild (18-4-5, in the Central Division)",
      "source": "ESPN",
      "url": "http://www.espn.com/nhl/preview?gameId=401892803",
-     "date": "2026-11-26"
-    },
-    {
-     "title": "Devils' Brenden Dillon to have hearing for hit on Blue Jackets' Denton Mateychuk",
-     "summary": "Brenden Dillon will have a hearing with the NHL Department of Safety on Thursday for his hit against Denton Mateychuk of the Columbus Blue Jackets.",
-     "source": "ESPN",
-     "url": "https://www.espn.com/nhl/story/_/id/50602167/devils-brenden-dillon-hearing-denton-mateychuk-hit",
      "date": "2026-11-26"
     }
    ],
@@ -675,7 +675,7 @@
     }
    ],
    "injuries": [
-    "Radek Faksa (out)",
+    "Radek Faksa (lower body, IR)",
     "Kyle Capobianco (leg, IR)",
     "Lian Bichsel (lower body, IR)",
     "Matt Duchene (IR)"
@@ -743,9 +743,9 @@
     }
    ],
    "injuries": [
+    "Mason Appleton (day-to-day)",
+    "William Wallinder (day-to-day)",
     "Simon Edvinsson (contract dispute, IR)",
-    "Mason Appleton (undisclosed, out)",
-    "William Wallinder (out)",
     "Sam Montembeault (lower body, IR)"
    ]
   },
@@ -811,8 +811,8 @@
     }
    ],
    "injuries": [
+    "Zach Hyman (day-to-day)",
     "Filip Hallander (knee, IR)",
-    "Zach Hyman (out)",
     "Alec Regula (undisclosed, IR)",
     "Frederik Andersen (knee, IR)",
     "Mattias Janmark (undisclosed, IR)"
@@ -1079,12 +1079,10 @@
     }
    ],
    "injuries": [
-    "Kaiden Guhle (day-to-day)",
-    "Zack Bolduc (day-to-day)",
+    "Kaiden Guhle (upper body, out)",
+    "Zack Bolduc (undisclosed, out)",
     "Mike Matheson (lower body, IR)",
-    "Josh Anderson (lower body, IR)",
-    "Chris Kreider (IR)",
-    "Lucas Condotta (IR)"
+    "Chris Kreider (IR)"
    ]
   },
   "NJD": {
@@ -1419,8 +1417,8 @@
     }
    ],
    "injuries": [
-    "Warren Foegele (knee, IR)",
-    "William Eklund (IR)"
+    "William Eklund (ankle, IR)",
+    "Warren Foegele (knee, IR)"
    ]
   },
   "PHI": {
@@ -1575,6 +1573,13 @@
      "date": "2026-12-02"
     },
     {
+     "title": "Kraken forward Berkly Catton out at least 5 months with fractured patella",
+     "summary": "The Kraken will be without Berkly Catton for at least five months after the Seattle forward suffered a fractured patella Saturday against the Oilers.",
+     "source": "ESPN",
+     "url": "https://www.espn.com/nhl/story/_/id/50666641/kraken-berkly-catton-fractured-patella-least-5-months",
+     "date": "2026-12-02"
+    },
+    {
      "title": "Kraken sign Simon Edvinsson to offer sheet; Red Wings can match",
      "summary": "With a deadline looming, the Kraken signed restricted free agent defenseman Simon Edvinsson to a 2-year, $19 million offer sheet, which the Red Wings can match.",
      "source": "ESPN",
@@ -1608,18 +1613,11 @@
      "source": "ESPN",
      "url": "http://www.espn.com/nhl/recap?gameId=401892809",
      "date": "2026-11-28"
-    },
-    {
-     "title": "Oilers bring 4-game losing streak into matchup against the Kraken",
-     "summary": "Seattle Kraken (11-10-1, in the Pacific Division) vs. Edmonton Oilers (17-6-4, in the Pacific Division)",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/preview?gameId=401892809",
-     "date": "2026-11-26"
     }
    ],
    "injuries": [
-    "Bobby McMann (IR)",
     "Berkly Catton (IR)",
+    "Bobby McMann (IR)",
     "Philipp Grubauer (IR)",
     "Jake O'Brien (lower body, IR)",
     "Jared McCann (lower body, IR)"
@@ -1755,8 +1753,7 @@
     }
    ],
    "injuries": [
-    "Brandon Carlo (lower body, IR)",
-    "Jimmy Snuggerud (upper body, IR)",
+    "Pavel Buchnevich (day-to-day)",
     "Torey Krug (ankle, IR)",
     "Dillon Dube (IR)",
     "Tyler Tucker (IR)"
@@ -1824,13 +1821,13 @@
     }
    ],
    "injuries": [
-    "Erik Cernak (out)",
-    "Victor Hedman (out)",
+    "Erik Cernak (IR)",
+    "Anthony Cirelli (undisclosed, day-to-day)",
+    "Victor Hedman (undisclosed, IR)",
     "Nikita Kucherov (out)",
     "Brandon Hagel (out)",
     "Pontus Holmberg (IR)",
-    "Conor Geekie (shoulder, IR)",
-    "Anthony Cirelli (dtd)"
+    "Conor Geekie (shoulder, IR)"
    ]
   },
   "UTA": {
@@ -1895,13 +1892,13 @@
     }
    ],
    "injuries": [
+    "Nate Schmidt (upper body, IR)",
     "Logan Cooley (day-to-day)",
     "Daniil But (day-to-day)",
     "Mikhail Sergachev (lower body, IR)",
     "Michael Carcone (IR)",
     "John Marino (upper body, IR)",
     "Nick Schmaltz (IR)",
-    "Nate Schmidt (upper body, IR)",
     "Maveric Lamoureux (IR)"
    ]
   },
@@ -1967,8 +1964,8 @@
     }
    ],
    "injuries": [
-    "Elias N. Pettersson (out)",
-    "Zeev Buium (out)",
+    "Elias N. Pettersson (day-to-day)",
+    "Zeev Buium (day-to-day)",
     "Filip Chytil (IR)",
     "Elias Pettersson (upper body, IR)",
     "Brendan Gallagher (lower body, IR)",
@@ -2039,8 +2036,8 @@
     }
    ],
    "injuries": [
+    "Mark Stone (day-to-day)",
     "Trevor Connelly (day-to-day)",
-    "Mark Stone (out)",
     "Noah Hanifin (out)"
    ]
   },

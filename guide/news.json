@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T09:00:01-05:00",
+ "updated": "2026-12-03T17:00:01-05:00",
  "edition": "Pre-game",
  "teams": {
   "BOS": {
@@ -270,7 +270,7 @@
     }
    ],
    "injuries": [
-    "Zach Benson (day-to-day)",
+    "Zach Benson (upper body, day-to-day)",
     "Noah Ostlund (undisclosed, IR)",
     "Tyson Kozak (IR)",
     "Matt Grzelcyk (lower body, IR)"
@@ -338,7 +338,9 @@
     }
    ],
    "injuries": [
-    "Nikolaj Ehlers (day-to-day)"
+    "Taylor Hall (day-to-day)",
+    "Nikolaj Ehlers (lower body, out)",
+    "Andrei Svechnikov (day-to-day)"
    ]
   },
   "CBJ": {
@@ -537,7 +539,6 @@
     }
    ],
    "injuries": [
-    "Tyler Bertuzzi (illness, day-to-day)",
     "Patrick Kane (foot, IR)",
     "Connor Bedard (IR)",
     "Bowen Byram (upper body, IR)"
@@ -605,6 +606,8 @@
     }
    ],
    "injuries": [
+    "Fedor Svechkov (out)",
+    "Mackenzie Blackwood (day-to-day)",
     "Zachary L'Heureux (upper body, IR)",
     "Martin Necas (out)",
     "Nathan MacKinnon (lower body, IR)",
@@ -742,8 +745,8 @@
     }
    ],
    "injuries": [
-    "Mason Appleton (day-to-day)",
-    "William Wallinder (day-to-day)",
+    "William Wallinder (upper body, out)",
+    "Mason Appleton (out)",
     "Simon Edvinsson (contract dispute, IR)",
     "Sam Montembeault (lower body, IR)"
    ]
@@ -810,7 +813,7 @@
     }
    ],
    "injuries": [
-    "Zach Hyman (day-to-day)",
+    "Zach Hyman (out)",
     "Filip Hallander (knee, IR)",
     "Alec Regula (undisclosed, IR)",
     "Frederik Andersen (knee, IR)",
@@ -954,6 +957,13 @@
    "game": "Next: Tue Nov 10, 7:00 PM ET at MTL, Centre Bell (TSN2, RDS). Starter not announced.",
    "items": [
     {
+     "title": "Wild's Quinn Hughes to return vs. Kings after missing 6 games",
+     "summary": "Quinn Hughes will return for the Wild's road game against the Kings on Thursday after the star defenseman missed the past six games because of an undisclosed injury.",
+     "source": "ESPN",
+     "url": "https://www.espn.com/nhl/story/_/id/50677580/wild-quinn-hughes-return-vs-kings-missing-6-games",
+     "date": "2026-12-03"
+    },
+    {
      "title": "Kings take on the Wild on 4-game win streak",
      "summary": "Minnesota Wild (19-5-6, in the Central Division) vs. Los Angeles Kings (11-12-2, in the Pacific Division)",
      "source": "ESPN",
@@ -1001,18 +1011,10 @@
      "source": "ESPN",
      "url": "http://www.espn.com/nhl/preview?gameId=401892803",
      "date": "2026-11-26"
-    },
-    {
-     "title": "Mammoth's 4-3 win gives the Wild their first regulation loss in 16 games to end a franchise-best run",
-     "summary": "— Logan Cooley and Dylan Guenther each had a goal and an assist for the Utah Mammoth in a 4-3 win over the Minnesota Wild on Wednesday night. It was the first regulation loss for Minnesota in 16 games.",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/recap?gameId=401892791",
-     "date": "2026-11-26"
     }
    ],
    "injuries": [
-    "Quinn Hughes (upper body, IR)",
-    "Danila Yurov (out)",
+    "Danila Yurov (IR)",
     "Olli Maatta (upper body, IR)"
    ]
   },
@@ -1078,8 +1080,8 @@
     }
    ],
    "injuries": [
-    "Kaiden Guhle (upper body, out)",
-    "Zack Bolduc (undisclosed, out)",
+    "Kaiden Guhle (day-to-day)",
+    "Zack Bolduc (day-to-day)",
     "Mike Matheson (lower body, IR)",
     "Chris Kreider (IR)"
    ]
@@ -1146,7 +1148,7 @@
     }
    ],
    "injuries": [
-    "Jesper Bratt (out)",
+    "Jesper Bratt (face, out)",
     "Brenden Dillon (suspension)",
     "Anthony Mantha (neck, IR)",
     "Johnathan Kovacevic (ankle, IR)"
@@ -1416,8 +1418,7 @@
     }
    ],
    "injuries": [
-    "William Eklund (ankle, IR)",
-    "Warren Foegele (knee, IR)"
+    "William Eklund (ankle, IR)"
    ]
   },
   "PHI": {
@@ -1820,12 +1821,12 @@
     }
    ],
    "injuries": [
+    "Nikita Kucherov (day-to-day)",
+    "Anthony Cirelli (day-to-day)",
+    "Brandon Hagel (day-to-day)",
     "Sam O'Reilly (day-to-day)",
-    "Anthony Cirelli (out)",
     "Erik Cernak (IR)",
     "Victor Hedman (undisclosed, IR)",
-    "Nikita Kucherov (out)",
-    "Brandon Hagel (out)",
     "Pontus Holmberg (IR)",
     "Conor Geekie (shoulder, IR)"
    ]
@@ -1892,7 +1893,7 @@
     }
    ],
    "injuries": [
-    "Daniil But (undisclosed, out)",
+    "Daniil But (day-to-day)",
     "Nate Schmidt (upper body, IR)",
     "Mikhail Sergachev (lower body, IR)",
     "Michael Carcone (IR)",
@@ -1963,10 +1964,10 @@
     }
    ],
    "injuries": [
-    "Elias N. Pettersson (day-to-day)",
-    "Zeev Buium (day-to-day)",
-    "Filip Chytil (IR)",
+    "Zeev Buium (out)",
+    "Filip Chytil (upper body, IR)",
     "Elias Pettersson (upper body, IR)",
+    "Elias N. Pettersson (day-to-day)",
     "Brendan Gallagher (lower body, IR)",
     "Guillaume Brisebois (IR)",
     "Mackenzie MacEachern (IR)",
@@ -2035,9 +2036,9 @@
     }
    ],
    "injuries": [
-    "Mark Stone (day-to-day)",
-    "Trevor Connelly (day-to-day)",
-    "Noah Hanifin (out)"
+    "Noah Hanifin (out)",
+    "Trevor Connelly (dtd)",
+    "Mark Stone (dtd)"
    ]
   },
   "WPG": {

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T17:00:01-05:00",
+ "updated": "2026-12-03T09:00:01-05:00",
  "edition": "Pre-game",
  "teams": {
   "BOS": {
@@ -338,8 +338,7 @@
     }
    ],
    "injuries": [
-    "Nikolaj Ehlers (day-to-day)",
-    "Logan Stankoven (dtd)"
+    "Nikolaj Ehlers (day-to-day)"
    ]
   },
   "CBJ": {
@@ -700,6 +699,13 @@
      "date": "2026-12-02"
     },
     {
+     "title": "Red Wings match? A trade on the way? The six Simon Edvinsson offer sheet scenarios explained",
+     "summary": "Will he play for the Kraken, Red Wings or another team altogether this season?",
+     "source": "ESPN",
+     "url": "https://www.espn.com/nhl/story/_/id/50662842/nhl-2026-27-simon-edvinsson-offer-sheet-red-wings-kraken-trade-draft-picks",
+     "date": "2026-12-02"
+    },
+    {
      "title": "Kraken sign Simon Edvinsson to offer sheet; Red Wings can match",
      "summary": "With a deadline looming, the Kraken signed restricted free agent defenseman Simon Edvinsson to a 2-year, $19 million offer sheet, which the Red Wings can match.",
      "source": "ESPN",
@@ -733,13 +739,6 @@
      "source": "ESPN",
      "url": "http://www.espn.com/nhl/recap?gameId=401892802",
      "date": "2026-11-27"
-    },
-    {
-     "title": "Red Wings visit the Blue Jackets after Finnie's 2-goal game",
-     "summary": "Detroit Red Wings (9-12-3, in the Atlantic Division) vs. Columbus Blue Jackets (9-13-1, in the Metropolitan Division)",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/preview?gameId=401892802",
-     "date": "2026-11-26"
     }
    ],
    "injuries": [
@@ -1022,6 +1021,13 @@
    "game": "Next: Tue Nov 10, 7:00 PM ET vs Minnesota Wild, Centre Bell (MINNHL, RDS, TSN2, Wild+). Starter not announced.",
    "items": [
     {
+     "title": "Sam O’Reilly breaks 3rd-period tie, injury-depleted Lightning beat Canadiens 2-1",
+     "summary": "— Sam O’Reilly scored the go-ahead goal midway through the third period, Andrei Vasilevskiy stopped 21 shots and the injury-depleted Tampa Bay Lightning beat the slumping Montreal Canadiens 2-1 on Wednesday night.",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/recap?gameId=401892840",
+     "date": "2026-12-03"
+    },
+    {
      "title": "Canadiens bring 5-game losing streak into matchup with the Lightning",
      "summary": "Tampa Bay Lightning (16-8-2, in the Atlantic Division) vs. Montreal Canadiens (14-9-5, in the Atlantic Division)",
      "source": "ESPN",
@@ -1068,13 +1074,6 @@
      "summary": "Darcy Kuemper stopped 29 shots as the Kings spoiled Dylan Larkin's debut with the Canadiens with a 2-1 victory Monday night.",
      "source": "ESPN",
      "url": "https://www.espn.com/nhl/story/_/id/50579338/center-dylan-larkin-picks-assist-debut-montreal",
-     "date": "2026-11-24"
-    },
-    {
-     "title": "Kuemper makes 29 saves as Kings beat Canadiens 2-1; Larkin picks up an assist in Montreal debut",
-     "summary": "— Darcy Kuemper stopped 29 shots as the Los Angeles Kings spoiled Dylan Larkin’s debut with the Montreal Canadiens with a 2-1 victory Monday night.",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/recap?gameId=401892774",
      "date": "2026-11-24"
     }
    ],
@@ -1426,6 +1425,13 @@
    "game": "Next: Sun Nov 08, 7:00 PM ET at Calgary, Scotiabank Saddledome (NBCSP, SNW). Expected starter: Dan Vladar (projected).",
    "items": [
     {
+     "title": "Wysh List: On Matvei Michkov and 'bad NHL teammates'",
+     "summary": "Michkov is a Rorschach test on skates. Here's how situations like this have been navigated, and what comes next.",
+     "source": "ESPN",
+     "url": "https://www.espn.com/nhl/story/_/id/50669146/nhl-2026-27-wysh-list-matvei-michkov-flyers-chaos-turmoil-trade",
+     "date": "2026-12-03"
+    },
+    {
      "title": "Flyers take on the Islanders in division play",
      "summary": "New York Islanders (13-9-5, in the Metropolitan Division) vs. Philadelphia Flyers (10-14-6, in the Metropolitan Division)",
      "source": "ESPN",
@@ -1473,13 +1479,6 @@
      "source": "ESPN",
      "url": "https://www.espn.com/nhl/story/_/id/50613799/flyers-sit-matvei-michkov-due-internal-team-matter",
      "date": "2026-11-27"
-    },
-    {
-     "title": "Flyers beat Canucks 5-2 after leading scorer Matvei Michkov is benched for 'internal team matter'",
-     "summary": "— Travis Konecny, Porter Martone and Tyson Foerster scored on the power play and the Flyers beat the Vancouver Canucks 5-2 Friday with Philadelphia leading scorer Matvei Michkov benched.",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/recap?gameId=401892800",
-     "date": "2026-11-27"
     }
    ],
    "injuries": [
@@ -1490,6 +1489,20 @@
    "headline": "The Penguins (6-9-2) play at Anaheim on the second night of a back-to-back after a 5-2 win in Los Angeles ended a four-game skid.",
    "game": "Next: Sun Nov 08, 8:00 PM ET at Anaheim, Honda Center (Prime Video, SN, SN-PIT). Expected starter: Arturs Silovs.",
    "items": [
+    {
+     "title": "Penguins beat the Blues 3-2 to escape the Eastern Conference cellar",
+     "summary": "— Ben Kindel broke a tie with 2:54 left and the Pittsburgh Penguins beat the St. Louis Blues 3-2 on Wednesday night to escape the Eastern Conference cellar.",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/recap?gameId=401892841",
+     "date": "2026-12-03"
+    },
+    {
+     "title": "Penguins' Crosby, Malkin, Letang play in record-tying 1,040th game together",
+     "summary": "Sidney Crosby, Evgeni Malkin and Kris Letang played in their 1,040th game together Wednesday night, equaling an NHL record.",
+     "source": "ESPN",
+     "url": "https://www.espn.com/nhl/story/_/id/50669754/penguins-crosby-malkin-letang-match-nhl-record",
+     "date": "2026-12-03"
+    },
     {
      "title": "Blues take on the Penguins in a non-conference matchup",
      "summary": "Pittsburgh Penguins (9-16-2, in the Metropolitan Division) vs. St. Louis Blues (14-10-3, in the Central Division)",
@@ -1531,23 +1544,10 @@
      "source": "ESPN",
      "url": "http://www.espn.com/nhl/preview?gameId=401892815",
      "date": "2026-11-28"
-    },
-    {
-     "title": "Penguins snap a 5-game skid with a 6-3 victory over the Sabres",
-     "summary": "— Ben Kindel, Rutger McGroarty, Ville Koivunen and Evgeni Malkin each had a goal and an assist, and the Pittsburgh Penguins beat the Buffalo Sabres 6-3 on Friday night to snap a five-game losing streak.",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/recap?gameId=401892808",
-     "date": "2026-11-28"
-    },
-    {
-     "title": "Penguins take losing streak into game against the Sabres",
-     "summary": "Pittsburgh Penguins (7-15-2, in the Metropolitan Division) vs. Buffalo Sabres (11-10-4, in the Atlantic Division)",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/preview?gameId=401892808",
-     "date": "2026-11-26"
     }
    ],
    "injuries": [
+    "Connor Dewar (day-to-day)",
     "Egor Chinakhov (IR)",
     "Nick Robertson (IR)",
     "Elmer Soderblom (upper body, IR)",
@@ -1580,6 +1580,13 @@
      "date": "2026-12-02"
     },
     {
+     "title": "Red Wings match? A trade on the way? The six Simon Edvinsson offer sheet scenarios explained",
+     "summary": "Will he play for the Kraken, Red Wings or another team altogether this season?",
+     "source": "ESPN",
+     "url": "https://www.espn.com/nhl/story/_/id/50662842/nhl-2026-27-simon-edvinsson-offer-sheet-red-wings-kraken-trade-draft-picks",
+     "date": "2026-12-02"
+    },
+    {
      "title": "Kraken sign Simon Edvinsson to offer sheet; Red Wings can match",
      "summary": "With a deadline looming, the Kraken signed restricted free agent defenseman Simon Edvinsson to a 2-year, $19 million offer sheet, which the Red Wings can match.",
      "source": "ESPN",
@@ -1605,13 +1612,6 @@
      "summary": "Edmonton Oilers (17-7-4, in the Pacific Division) vs. Seattle Kraken (12-10-1, in the Pacific Division)",
      "source": "ESPN",
      "url": "http://www.espn.com/nhl/preview?gameId=401892822",
-     "date": "2026-11-28"
-    },
-    {
-     "title": "Kakko scores twice in 3rd as Kraken hand Oilers their 5th straight loss",
-     "summary": "— Kaapo Kakko scored twice in a two-minute span in the third period and the Seattle Kraken beat Edmonton 4-2 on Friday night, handing the Oilers their fifth straight loss in the opener the home-and-home set.",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/recap?gameId=401892809",
      "date": "2026-11-28"
     }
    ],
@@ -1696,6 +1696,13 @@
    "game": "Next: Tue Nov 10, 8:00 PM ET vs Detroit Red Wings, Enterprise Center (HBO MAX, SN+, TNT). Starter not announced.",
    "items": [
     {
+     "title": "Penguins beat the Blues 3-2 to escape the Eastern Conference cellar",
+     "summary": "— Ben Kindel broke a tie with 2:54 left and the Pittsburgh Penguins beat the St. Louis Blues 3-2 on Wednesday night to escape the Eastern Conference cellar.",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/recap?gameId=401892841",
+     "date": "2026-12-03"
+    },
+    {
      "title": "Blues take on the Penguins in a non-conference matchup",
      "summary": "Pittsburgh Penguins (9-16-2, in the Metropolitan Division) vs. St. Louis Blues (14-10-3, in the Central Division)",
      "source": "ESPN",
@@ -1743,17 +1750,9 @@
      "source": "ESPN",
      "url": "https://www.espn.com/nhl/story/_/id/50586281/joel-hofer-supplants-jordan-binnington-blues-starting-goaltender",
      "date": "2026-11-24"
-    },
-    {
-     "title": "Blues rally from late 3-goal deficit and beat Oilers 5-4 in shootout for 4th straight win",
-     "summary": "— The surging St. Louis Blues overcame a three-goal deficit in the final 10 minutes of regulation for the first time in franchise history and then beat the Edmonton Oilers in a shootout for a dramatic 5-4 victory on Sunday night for their fourth...",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/recap?gameId=401892770",
-     "date": "2026-11-23"
     }
    ],
    "injuries": [
-    "Pavel Buchnevich (day-to-day)",
     "Torey Krug (ankle, IR)",
     "Dillon Dube (IR)",
     "Tyler Tucker (IR)"
@@ -1763,6 +1762,13 @@
    "headline": "The Lightning beat Minnesota 4-3 in overtime on Saturday and play at Winnipeg on Sunday on the back end of a back-to-back.",
    "game": "Next: Sun Nov 08, 6:00 PM ET at WPG, Canada Life Centre (TSN3, The Spot). Andrei Vasilevskiy projected to start.",
    "items": [
+    {
+     "title": "Sam O’Reilly breaks 3rd-period tie, injury-depleted Lightning beat Canadiens 2-1",
+     "summary": "— Sam O’Reilly scored the go-ahead goal midway through the third period, Andrei Vasilevskiy stopped 21 shots and the injury-depleted Tampa Bay Lightning beat the slumping Montreal Canadiens 2-1 on Wednesday night.",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/recap?gameId=401892840",
+     "date": "2026-12-03"
+    },
     {
      "title": "Canadiens bring 5-game losing streak into matchup with the Lightning",
      "summary": "Tampa Bay Lightning (16-8-2, in the Atlantic Division) vs. Montreal Canadiens (14-9-5, in the Atlantic Division)",
@@ -1811,18 +1817,12 @@
      "source": "ESPN",
      "url": "https://www.espn.com/nhl/story/_/id/50583955/lightning-conor-geekie-4-5-months-shoulder-surgery",
      "date": "2026-11-24"
-    },
-    {
-     "title": "Tage Thompson scores twice as Sabres top Lightning, 6-2",
-     "summary": "— Tage Thompson scored twice, Zach Benson had a goal and two assists and Ukka-Pekka Luukkonen finished with 29 saves and the Buffalo Sabres beat the Tampa Bay Lightning 6-2 on Sunday.",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/recap?gameId=401892769",
-     "date": "2026-11-23"
     }
    ],
    "injuries": [
+    "Sam O'Reilly (day-to-day)",
+    "Anthony Cirelli (out)",
     "Erik Cernak (IR)",
-    "Anthony Cirelli (undisclosed, day-to-day)",
     "Victor Hedman (undisclosed, IR)",
     "Nikita Kucherov (out)",
     "Brandon Hagel (out)",
@@ -1834,6 +1834,20 @@
    "headline": "The Mammoth lost 4-2 in Ottawa on Saturday to finish a five-game road trip 2-2-1.",
    "game": "Next: Wed Nov 11, 9:30 PM ET at Vegas Golden Knights, T-Mobile Arena (HBO MAX, TNT, truTV). Starter not announced.",
    "items": [
+    {
+     "title": "Mammoth visit the Golden Knights after Keller's 2-goal game",
+     "summary": "Utah Mammoth (16-11-3, in the Central Division) vs. Vegas Golden Knights (16-7-6, in the Pacific Division)",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/preview?gameId=401892853",
+     "date": "2026-12-03"
+    },
+    {
+     "title": "Guenther has lone shootout goal to lift the Mammoth past the Jets, 6-5",
+     "summary": "— Dylan Guenther beat Stuart Skinner between the legs for the lone shootout goal and the Utah Mammoth outlasted the Winnipeg Jets 6-5 on Wednesday night.",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/recap?gameId=401892842",
+     "date": "2026-12-03"
+    },
     {
      "title": "Mammoth host the Jets after overtime win",
      "summary": "Winnipeg Jets (14-11-4, in the Central Division) vs. Utah Mammoth (15-11-3, in the Central Division)",
@@ -1875,26 +1889,11 @@
      "source": "ESPN",
      "url": "http://www.espn.com/nhl/recap?gameId=401892797",
      "date": "2026-11-27"
-    },
-    {
-     "title": "Predators try to extend home win streak, face the Mammoth",
-     "summary": "Utah Mammoth (13-10-3, in the Central Division) vs. Nashville Predators (13-6-5, in the Central Division)",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/preview?gameId=401892797",
-     "date": "2026-11-26"
-    },
-    {
-     "title": "Mammoth's 4-3 win gives the Wild their first regulation loss in 16 games to end a franchise-best run",
-     "summary": "— Logan Cooley and Dylan Guenther each had a goal and an assist for the Utah Mammoth in a 4-3 win over the Minnesota Wild on Wednesday night. It was the first regulation loss for Minnesota in 16 games.",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/recap?gameId=401892791",
-     "date": "2026-11-26"
     }
    ],
    "injuries": [
+    "Daniil But (undisclosed, out)",
     "Nate Schmidt (upper body, IR)",
-    "Logan Cooley (day-to-day)",
-    "Daniil But (day-to-day)",
     "Mikhail Sergachev (lower body, IR)",
     "Michael Carcone (IR)",
     "John Marino (upper body, IR)",
@@ -1979,6 +1978,13 @@
    "game": "Next: Sun Nov 08, 3:30 PM ET at BUF, KeyBank Center (MSG-B, SCRIPPS, SN1, TVAS). Carter Hart projected to start.",
    "items": [
     {
+     "title": "Mammoth visit the Golden Knights after Keller's 2-goal game",
+     "summary": "Utah Mammoth (16-11-3, in the Central Division) vs. Vegas Golden Knights (16-7-6, in the Pacific Division)",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/preview?gameId=401892853",
+     "date": "2026-12-03"
+    },
+    {
      "title": "Adrian Kempe's shootout winner sends the Kings past the Golden Knights 4-3",
      "summary": "— Adrian Kempe scored the winner and Darcy Kuemper stopped all three Vegas attempts in the shootout to give the Los Angeles Kings a 4-3 victory over the Golden Knights on Tuesday night.",
      "source": "ESPN",
@@ -2026,13 +2032,6 @@
      "source": "ESPN",
      "url": "http://www.espn.com/nhl/recap?gameId=401892780",
      "date": "2026-11-25"
-    },
-    {
-     "title": "NHL Tonight: Golden Knights-Oilers takes center stage on Tuesday",
-     "summary": "Find game previews, betting intel, broadcast information, stats and highlights here.",
-     "source": "ESPN",
-     "url": "https://www.espn.com/nhl/story/_/id/50575154/nhl-2026-27-tonight-games-schedule-matchups-stats-top-players-betting",
-     "date": "2026-11-24"
     }
    ],
    "injuries": [
@@ -2045,6 +2044,13 @@
    "headline": "The Jets host Tampa Bay on Sunday after a 6-2 win over Vancouver on Thursday.",
    "game": "Next: Sun Nov 08, 6:00 PM ET vs TBL, Canada Life Centre (TSN3, The Spot). Stuart Skinner projected to start.",
    "items": [
+    {
+     "title": "Guenther has lone shootout goal to lift the Mammoth past the Jets, 6-5",
+     "summary": "— Dylan Guenther beat Stuart Skinner between the legs for the lone shootout goal and the Utah Mammoth outlasted the Winnipeg Jets 6-5 on Wednesday night.",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/recap?gameId=401892842",
+     "date": "2026-12-03"
+    },
     {
      "title": "Mammoth host the Jets after overtime win",
      "summary": "Winnipeg Jets (14-11-4, in the Central Division) vs. Utah Mammoth (15-11-3, in the Central Division)",
@@ -2093,13 +2099,6 @@
      "source": "ESPN",
      "url": "http://www.espn.com/nhl/recap?gameId=401892807",
      "date": "2026-11-28"
-    },
-    {
-     "title": "New York takes on Winnipeg following shootout win",
-     "summary": "Winnipeg Jets (13-9-4, in the Central Division) vs. New York Islanders (12-7-5, in the Metropolitan Division)",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/preview?gameId=401892807",
-     "date": "2026-11-26"
     }
    ],
    "injuries": [

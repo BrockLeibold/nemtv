@@ -1,11 +1,18 @@
 {
- "updated": "2026-12-03T17:00:01-05:00",
+ "updated": "2026-12-04T09:00:01-05:00",
  "edition": "Pre-game",
  "teams": {
   "BOS": {
    "headline": "The Bruins beat Florida 4-1 at home on Nov. 8 for their fourth straight win behind 40 saves from Jeremy Swayman.",
    "game": "Next: Thu Nov 12, 7:00 PM ET vs MTL, TD Garden (NESN, RDS, TSN2). Starter not announced.",
    "items": [
+    {
+     "title": "Red Wings take losing streak into game against the Bruins",
+     "summary": "Detroit Red Wings (10-15-3, in the Atlantic Division) vs. Boston Bruins (16-10-1, in the Atlantic Division)",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/preview?gameId=401892859",
+     "date": "2026-12-04"
+    },
     {
      "title": "Avalanche surge past Bruins 6-3, stretching a season-best 5-game win streak",
      "summary": "— Cale Makar had two goals, including a late empty-netter, Gabriel Landeskog had a goal and two assists, and the Colorado Avalanche extended their season-best win streak to five games with a 6-3 victory over the Boston Bruins on Tuesday night.",
@@ -54,13 +61,6 @@
      "source": "ESPN",
      "url": "http://www.espn.com/nhl/preview?gameId=401892824",
      "date": "2026-11-28"
-    },
-    {
-     "title": "Morgan Rielly scores twice as Maple Leafs defeat Bruins, who lose David Pastrnak to injury",
-     "summary": "— Morgan Rielly scored his first two goals of the season, including the 100th of his career, to lead the Toronto Maple Leafs to a 3-1 victory over the Boston Bruins on Friday.",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/recap?gameId=401892795",
-     "date": "2026-11-27"
     }
    ],
    "injuries": [
@@ -73,6 +73,27 @@
    "headline": "The Leafs lost 4-2 to Montreal on Nov. 7 and lost Morgan Rielly to a lower-body injury before hosting New Jersey tonight.",
    "game": "Next: Sun Nov 8, 7:00 PM ET vs NJD, Scotiabank Arena (MSGSN, NHLN, TSN4). Anthony Stolarz expected to start.",
    "items": [
+    {
+     "title": "Maple Leafs visit the Hurricanes in Eastern Conference action",
+     "summary": "Toronto Maple Leafs (11-15-4, in the Atlantic Division) vs. Carolina Hurricanes (21-4-3, in the Metropolitan Division)",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/preview?gameId=401892866",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Leafs' Sergei Bobrovsky makes 22 saves, falls in reunion with ex-team Panthers",
+     "summary": "Sergei Bobrovsky stopped 22 shots but lost 2-1 in his first game against the Panthers since departing for Toronto in free agency last summer.",
+     "source": "ESPN",
+     "url": "https://www.espn.com/nhl/story/_/id/50681606/leafs-sergei-bobrovsky-falls-reunion-ex-team-panthers",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Marchand scores on Florida's 1st shot on Bobrovsky in a 2-1 victory over the Maple Leafs",
+     "summary": "— Brad Marchand scored on Florida's first shot on former Panthers goalie Sergei Bobrovsky, and Seth Jones added a goal in a 2-1 victory over the Toronto Maple Leafs on Thursday night.",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/recap?gameId=401892843",
+     "date": "2026-12-04"
+    },
     {
      "title": "Panthers play the Maple Leafs after Tkachuk's 2-goal showing",
      "summary": "Florida Panthers (16-9-3, in the Atlantic Division) vs. Toronto Maple Leafs (11-14-4, in the Atlantic Division)",
@@ -107,27 +128,6 @@
      "source": "ESPN",
      "url": "http://www.espn.com/nhl/preview?gameId=401892815",
      "date": "2026-11-28"
-    },
-    {
-     "title": "Maple Leafs' Chris Tanev injured in collision vs. Bruins, placed on IR",
-     "summary": "Chris Tanev required help to get off the ice after a collision with Bruins forward Mark Kastelic three minutes into the second period.",
-     "source": "ESPN",
-     "url": "https://www.espn.com/nhl/story/_/id/50622164/maple-leafs-place-chris-tanev-injured-reserve",
-     "date": "2026-11-28"
-    },
-    {
-     "title": "Morgan Rielly scores twice as Maple Leafs defeat Bruins, who lose David Pastrnak to injury",
-     "summary": "— Morgan Rielly scored his first two goals of the season, including the 100th of his career, to lead the Toronto Maple Leafs to a 3-1 victory over the Boston Bruins on Friday.",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/recap?gameId=401892795",
-     "date": "2026-11-27"
-    },
-    {
-     "title": "Maple Leafs take on the Bruins in Atlantic Division action",
-     "summary": "Toronto Maple Leafs (9-14-3, in the Atlantic Division) vs. Boston Bruins (15-8-1, in the Atlantic Division)",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/preview?gameId=401892795",
-     "date": "2026-11-26"
     }
    ],
    "injuries": [
@@ -145,6 +145,13 @@
    "headline": "The Ducks (9-7-1) host Pittsburgh on a four-game win streak after rallying past Calgary 5-3.",
    "game": "Next: Sun Nov 08, 8:00 PM ET vs Pittsburgh, Honda Center (Prime Video, SN, SN-PIT). Expected starter: Ville Husso (could start).",
    "items": [
+    {
+     "title": "Ducks bring losing streak into home matchup against the Kraken",
+     "summary": "Seattle Kraken (13-11-2, in the Pacific Division) vs. Anaheim Ducks (12-15-2, in the Pacific Division)",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/preview?gameId=401892858",
+     "date": "2026-12-04"
+    },
     {
      "title": "Kirill Kaprizov lifts Wild over Ducks 5-4 in OT after Stian Solberg's late tying goal",
      "summary": "— Kirill Kaprizov scored 47 seconds into overtime and the Minnesota Wild overcame Stian Solberg's late tying goal to extend their mastery against the Anaheim Ducks with a 5-4 victory Tuesday night.",
@@ -193,13 +200,6 @@
      "source": "ESPN",
      "url": "http://www.espn.com/nhl/preview?gameId=401892804",
      "date": "2026-11-26"
-    },
-    {
-     "title": "Cutter Gauthier scores again to help the Ducks rout the Sharks 7-0",
-     "summary": "— Cutter Gauthier scored his 23rd goal of the season to tie for the NHL lead, Laurent Brossoit made 22 saves and the Anaheim Ducks routed the San Jose Sharks 7-0 on Wednesday night to end a four-game losing streak.",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/recap?gameId=401892793",
-     "date": "2026-11-26"
     }
    ],
    "injuries": [
@@ -212,6 +212,20 @@
    "headline": "In progress at 5 PM ET: Vegas led Buffalo 1-0 on a Mitch Marner goal. The Sabres host Vegas on Sunday after a 5-2 win over Columbus on Friday.",
    "game": "Next: Sun Nov 08, 3:30 PM ET vs VGK, KeyBank Center (MSG-B, SCRIPPS, SN1, TVAS). Colten Ellis expected to start (Die by the Blade); THN projected Luukkonen.",
    "items": [
+    {
+     "title": "Canucks host the Sabres on losing streak",
+     "summary": "Buffalo Sabres (12-11-5, in the Atlantic Division) vs. Vancouver Canucks (6-22-2, in the Pacific Division)",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/preview?gameId=401892857",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Samuelsson scores twice, Luukkonen makes 35 saves in Sabres' 4-0 win over Flames",
+     "summary": "— Mattias Samuelsson scored twice, Ukko-Pekka Luukkonen made 35 saves and the Buffalo Sabres beat the Calgary Flames 4-0 on Thursday night.",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/recap?gameId=401892850",
+     "date": "2026-12-04"
+    },
     {
      "title": "Flames aim to break home losing streak in matchup with the Sabres",
      "summary": "Buffalo Sabres (11-11-5, in the Atlantic Division) vs. Calgary Flames (12-15-2, in the Pacific Division)",
@@ -253,24 +267,9 @@
      "source": "ESPN",
      "url": "http://www.espn.com/nhl/recap?gameId=401892782",
      "date": "2026-11-26"
-    },
-    {
-     "title": "Tage Thompson scores twice as Sabres top Lightning, 6-2",
-     "summary": "— Tage Thompson scored twice, Zach Benson had a goal and two assists and Ukka-Pekka Luukkonen finished with 29 saves and the Buffalo Sabres beat the Tampa Bay Lightning 6-2 on Sunday.",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/recap?gameId=401892769",
-     "date": "2026-11-23"
-    },
-    {
-     "title": "Bennett has hat trick, helps set up Vilmanis' winner as Panthers hold off Sabres 4-3",
-     "summary": "— Sam Bennett had a hat trick and set up the go-ahead goal by Sandis Vilmanis with 3:18 left, and the Florida Panthers beat the Buffalo Sabres 4-3 on Saturday night.",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/recap?gameId=401892756",
-     "date": "2026-11-22"
     }
    ],
    "injuries": [
-    "Zach Benson (upper body, day-to-day)",
     "Noah Ostlund (undisclosed, IR)",
     "Tyson Kozak (IR)",
     "Matt Grzelcyk (lower body, IR)"
@@ -280,6 +279,20 @@
    "headline": "The Hurricanes beat Chicago 9-2 on Saturday and leave for two games against Seattle in Finland.",
    "game": "Next: Thu Nov 12, 12:00 PM ET at SEA, Veikkaus Arena, Helsinki (NHLN, Prime Video, SN+, TVAS). Starter not announced.",
    "items": [
+    {
+     "title": "Maple Leafs visit the Hurricanes in Eastern Conference action",
+     "summary": "Toronto Maple Leafs (11-15-4, in the Atlantic Division) vs. Carolina Hurricanes (21-4-3, in the Metropolitan Division)",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/preview?gameId=401892866",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Blue Jackets rally in 3rd period to beat the Hurricanes 3-2",
+     "summary": "— Kent Johnson and Charlie Coyle scored in a 46-second span of the third period, Jet Greaves stopped 40 shots and the Columbus Blue Jackets rallied to beat the Carolina Hurricanes 3-2 on Thursday night.",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/recap?gameId=401892848",
+     "date": "2026-12-04"
+    },
     {
      "title": "Blue Jackets play the Hurricanes after Del Bel Belluz's 2-goal showing",
      "summary": "Columbus Blue Jackets (10-14-1, in the Metropolitan Division) vs. Carolina Hurricanes (21-3-3, in the Metropolitan Division)",
@@ -321,32 +334,31 @@
      "source": "ESPN",
      "url": "http://www.espn.com/nhl/recap?gameId=401892783",
      "date": "2026-11-26"
-    },
-    {
-     "title": "Bussi makes 25 saves and Hurricanes down Rangers 5-2",
-     "summary": "— Jackson Blake put Carolina ahead to stay midway through the second period and Brandon Bussi made 25 saves and the Carolina Hurricanes defeated the New York Rangers 5-2 on Sunday.",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/recap?gameId=401892768",
-     "date": "2026-11-22"
-    },
-    {
-     "title": "Hurricanes surge past Oilers for 7-4 victory",
-     "summary": "— Andrei Svechnikov scored two goals and Sebastian Aho had a goal and two assists to lead the Carolina Hurricanes to a 7-4 win over the Edmonton Oilers on Saturday.",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/recap?gameId=401892754",
-     "date": "2026-11-21"
     }
    ],
    "injuries": [
-    "Taylor Hall (day-to-day)",
-    "Nikolaj Ehlers (lower body, out)",
-    "Andrei Svechnikov (day-to-day)"
+    "Andrei Svechnikov (out)",
+    "Nikolaj Ehlers (lower body, out)"
    ]
   },
   "CBJ": {
    "headline": "The Blue Jackets lost 5-2 in Buffalo and lost Sean Monahan and Dmitri Voronkov to injuries.",
    "game": "Next: Tue Nov 10, 7:30 PM ET vs FLA, Nationwide Arena (Disney+, ESPN+, HULU, SN). Starter not announced.",
    "items": [
+    {
+     "title": "Predators host the Blue Jackets after Stamkos' 2-goal game",
+     "summary": "Columbus Blue Jackets (11-14-1, in the Metropolitan Division) vs. Nashville Predators (15-7-6, in the Central Division)",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/preview?gameId=401892861",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Blue Jackets rally in 3rd period to beat the Hurricanes 3-2",
+     "summary": "— Kent Johnson and Charlie Coyle scored in a 46-second span of the third period, Jet Greaves stopped 40 shots and the Columbus Blue Jackets rallied to beat the Carolina Hurricanes 3-2 on Thursday night.",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/recap?gameId=401892848",
+     "date": "2026-12-04"
+    },
     {
      "title": "Blue Jackets play the Hurricanes after Del Bel Belluz's 2-goal showing",
      "summary": "Columbus Blue Jackets (10-14-1, in the Metropolitan Division) vs. Carolina Hurricanes (21-3-3, in the Metropolitan Division)",
@@ -388,20 +400,6 @@
      "source": "ESPN",
      "url": "http://www.espn.com/nhl/recap?gameId=401892802",
      "date": "2026-11-27"
-    },
-    {
-     "title": "Red Wings visit the Blue Jackets after Finnie's 2-goal game",
-     "summary": "Detroit Red Wings (9-12-3, in the Atlantic Division) vs. Columbus Blue Jackets (9-13-1, in the Metropolitan Division)",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/preview?gameId=401892802",
-     "date": "2026-11-26"
-    },
-    {
-     "title": "Gritsyuk scores in shootout as Devils beat Blue Jackets 3-2",
-     "summary": "— Arseny Gritsyuk scored in a shootout and New Jersey Devils beat Columbus 3-2 on Wednesday night, topping the Blue Jackets for the second time in three days and sending them to their fourth consecutive home loss.",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/recap?gameId=401892788",
-     "date": "2026-11-26"
     }
    ],
    "injuries": [
@@ -414,6 +412,20 @@
    "headline": "The Flames (7-9-1) host Philadelphia after losing defenceman Kevin Bahl for the season with a ruptured Achilles tendon.",
    "game": "Next: Sun Nov 08, 7:00 PM ET vs Philadelphia, Scotiabank Saddledome (NBCSP, SNW). Expected starter: Devin Cooley.",
    "items": [
+    {
+     "title": "Flames host the Capitals, look to stop home skid",
+     "summary": "Washington Capitals (13-13, in the Metropolitan Division) vs. Calgary Flames (12-16-2, in the Pacific Division)",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/preview?gameId=401892863",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Samuelsson scores twice, Luukkonen makes 35 saves in Sabres' 4-0 win over Flames",
+     "summary": "— Mattias Samuelsson scored twice, Ukko-Pekka Luukkonen made 35 saves and the Buffalo Sabres beat the Calgary Flames 4-0 on Thursday night.",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/recap?gameId=401892850",
+     "date": "2026-12-04"
+    },
     {
      "title": "Flames aim to break home losing streak in matchup with the Sabres",
      "summary": "Buffalo Sabres (11-11-5, in the Atlantic Division) vs. Calgary Flames (12-15-2, in the Pacific Division)",
@@ -455,24 +467,10 @@
      "source": "ESPN",
      "url": "http://www.espn.com/nhl/recap?gameId=401892796",
      "date": "2026-11-27"
-    },
-    {
-     "title": "Devils host the Flames after shootout victory",
-     "summary": "Calgary Flames (11-13-2, in the Pacific Division) vs. New Jersey Devils (17-8, in the Metropolitan Division)",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/preview?gameId=401892796",
-     "date": "2026-11-26"
-    },
-    {
-     "title": "Farabee has a goal and an assist to help the Flames beat the Penguins 6-3",
-     "summary": "— Joel Farabee had a goal and an assist and the Calgary Flames beat the Pittsburgh Penguins 6-3 on Wednesday night.",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/recap?gameId=401892786",
-     "date": "2026-11-26"
     }
    ],
    "injuries": [
-    "Brennan Othmann (day-to-day)",
+    "Brennan Othmann (out)",
     "Jonathan Huberdeau (undisclosed, IR)",
     "Kevin Bahl (IR)"
    ]
@@ -481,6 +479,20 @@
    "headline": "The Blackhawks lost 9-2 at Carolina on Saturday for their sixth straight loss.",
    "game": "Next: Thu Nov 12, 8:00 PM ET vs Buffalo Sabres, United Center (CHSN, MSG-B). Starter not announced.",
    "items": [
+    {
+     "title": "Blues take on the Blackhawks in division play",
+     "summary": "Chicago Blackhawks (12-15-2, in the Central Division) vs. St. Louis Blues (14-11-3, in the Central Division)",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/preview?gameId=401892856",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Stamkos, Marchessault each score twice, Saros makes 11 stops, Predators beat Blackhawks 6-0",
+     "summary": "— Steven Stamkos had two goals and an assist, Jonathan Marchessault also scored twice, and the Nashville Predators beat the Chicago Blackhawks 6-0 on Thursday night.",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/recap?gameId=401892849",
+     "date": "2026-12-04"
+    },
     {
      "title": "Blackhawks visit the Predators on 6-game winning streak",
      "summary": "Chicago Blackhawks (12-14-2, in the Central Division) vs. Nashville Predators (14-7-6, in the Central Division)",
@@ -522,20 +534,6 @@
      "source": "ESPN",
      "url": "http://www.espn.com/nhl/recap?gameId=401892806",
      "date": "2026-11-28"
-    },
-    {
-     "title": "Short-handed Blackhawks place Patrick Kane on injured reserve",
-     "summary": "In a move that was made retroactive to Wednesday, the Chicago Blackhawks placed forward Patrick Kane, 38, on injured reserve because of a lower-body injury before Friday's game against the Rangers and recalled forward Landon Slaggert from AHL Rockford.",
-     "source": "ESPN",
-     "url": "https://www.espn.com/nhl/story/_/id/50615550/chicago-blackhawks-place-patrick-kane-injured-reserve",
-     "date": "2026-11-28"
-    },
-    {
-     "title": "Chicago hosts New York following Kantserov's 2-goal game",
-     "summary": "New York Rangers (13-10-1, in the Metropolitan Division) vs. Chicago Blackhawks (9-14-2, in the Central Division)",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/preview?gameId=401892806",
-     "date": "2026-11-26"
     }
    ],
    "injuries": [
@@ -548,6 +546,20 @@
    "headline": "The Avalanche shut out the Red Wings 4-0 on Saturday behind four points from Martin Necas and 27 saves from Mackenzie Blackwood.",
    "game": "Next: Tue Nov 10, 7:00 PM ET at Toronto, Scotiabank Arena (ALT, TSN4, TVAS). Starter not announced.",
    "items": [
+    {
+     "title": "Avalanche aim to keep win streak alive, visit the Rangers",
+     "summary": "Colorado Avalanche (18-7-3, in the Central Division) vs. New York Rangers (15-12-1, in the Metropolitan Division)",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/preview?gameId=401892865",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Wedgewood makes 31 saves to help Avalanche to 4-0 win over Red Wings",
+     "summary": "— Scott Wedgewood made 31 saves and Sam Malinski matched a career best with three assists as the Colorado Avalanche won their sixth straight game, 4-0 over the Detroit Red Wings on Thursday night.",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/recap?gameId=401892845",
+     "date": "2026-12-04"
+    },
     {
      "title": "Avalanche visit the Red Wings after Makar's 2-goal game",
      "summary": "Colorado Avalanche (17-7-3, in the Central Division) vs. Detroit Red Wings (10-14-3, in the Atlantic Division)",
@@ -589,25 +601,10 @@
      "source": "ESPN",
      "url": "http://www.espn.com/nhl/preview?gameId=401892820",
      "date": "2026-11-28"
-    },
-    {
-     "title": "Makar gets shootout winner as Avalanche overcome 3-goal, 3rd-period deficit to beat Wild 4-3",
-     "summary": "— Cale Makar was the lone scorer in the shootout, and the Colorado Avalanche rallied from a three-goal deficit in the third period for a 4-3 victory over the Minnesota Wild on Friday.",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/recap?gameId=401892803",
-     "date": "2026-11-28"
-    },
-    {
-     "title": "Avalanche visit the Wild after Toews' 2-goal game",
-     "summary": "Colorado Avalanche (14-7-3, in the Central Division) vs. Minnesota Wild (18-4-5, in the Central Division)",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/preview?gameId=401892803",
-     "date": "2026-11-26"
     }
    ],
    "injuries": [
     "Fedor Svechkov (out)",
-    "Mackenzie Blackwood (day-to-day)",
     "Zachary L'Heureux (upper body, IR)",
     "Martin Necas (out)",
     "Nathan MacKinnon (lower body, IR)",
@@ -619,6 +616,13 @@
    "headline": "The Stars beat San Jose 4-3 behind three power-play goals and have four days off before hosting Winnipeg.",
    "game": "Next: Thu Nov 12, 8:00 PM ET vs WPG, American Airlines Center (KDFI, Prime Video, TSN3). Starter not announced.",
    "items": [
+    {
+     "title": "Kraken score 4 goals early and hold off Stars 4-3",
+     "summary": "— Brandon Montour, Jordan Eberle, Ryan Winterton and Mackie Samoskevich scored in the first 25 minutes and the Seattle Kraken held off the Dallas Stars 4-3 on Thursday night.",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/recap?gameId=401892852",
+     "date": "2026-12-04"
+    },
     {
      "title": "Dallas visits Seattle after Johnston's hat trick",
      "summary": "Dallas Stars (17-8-2, in the Central Division) vs. Seattle Kraken (12-11-2, in the Pacific Division)",
@@ -667,13 +671,6 @@
      "source": "ESPN",
      "url": "http://www.espn.com/nhl/preview?gameId=401892798",
      "date": "2026-11-26"
-    },
-    {
-     "title": "Mavrik Bourque returns to Dallas and scores his first goal for Nashville in 3-1 win",
-     "summary": "— Mavrick Bourque scored his first goal for Nashville, getting it against the team that traded him nearly five months ago as the Predators beat Dallas 3-1 on...",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/recap?gameId=401892790",
-     "date": "2026-11-26"
     }
    ],
    "injuries": [
@@ -687,6 +684,20 @@
    "headline": "The Red Wings were shut out 4-0 in Colorado for their third straight loss.",
    "game": "Next: Tue Nov 10, 8:00 PM ET at STL, Enterprise Center (TNT, HBO Max, SN+). Starter not announced.",
    "items": [
+    {
+     "title": "Red Wings take losing streak into game against the Bruins",
+     "summary": "Detroit Red Wings (10-15-3, in the Atlantic Division) vs. Boston Bruins (16-10-1, in the Atlantic Division)",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/preview?gameId=401892859",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Wedgewood makes 31 saves to help Avalanche to 4-0 win over Red Wings",
+     "summary": "— Scott Wedgewood made 31 saves and Sam Malinski matched a career best with three assists as the Colorado Avalanche won their sixth straight game, 4-0 over the Detroit Red Wings on Thursday night.",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/recap?gameId=401892845",
+     "date": "2026-12-04"
+    },
     {
      "title": "Avalanche visit the Red Wings after Makar's 2-goal game",
      "summary": "Colorado Avalanche (17-7-3, in the Central Division) vs. Detroit Red Wings (10-14-3, in the Atlantic Division)",
@@ -728,26 +739,13 @@
      "source": "ESPN",
      "url": "http://www.espn.com/nhl/recap?gameId=401892812",
      "date": "2026-11-29"
-    },
-    {
-     "title": "Detroit and Nashville hit the ice in non-conference matchup",
-     "summary": "Nashville Predators (13-6-6, in the Central Division) vs. Detroit Red Wings (10-12-3, in the Atlantic Division)",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/preview?gameId=401892812",
-     "date": "2026-11-28"
-    },
-    {
-     "title": "Gibson records 29th career shutout as Red Wings beat the Blue Jackets 2-0",
-     "summary": "— J.T. Compher and Alex DeBrincat scored, and John Gibson made 18 saves for his 29th career shutout as the Detroit Red Wings beat Columbus 2-0 Friday, sending the Blue Jackets to their fifth consecutive home loss.",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/recap?gameId=401892802",
-     "date": "2026-11-27"
     }
    ],
    "injuries": [
+    "Michael Rasmussen (day-to-day)",
+    "Simon Edvinsson (IR)",
     "William Wallinder (upper body, out)",
     "Mason Appleton (out)",
-    "Simon Edvinsson (contract dispute, IR)",
     "Sam Montembeault (lower body, IR)"
    ]
   },
@@ -755,6 +753,13 @@
    "headline": "The Oilers beat the Canucks 4-2 on Saturday as Draisaitl scored twice and McDavid ran his season-opening point streak to 18 games.",
    "game": "Next: Mon Nov 9, 8:00 PM ET vs NY Rangers, Rogers Place (MSG, SN+, TVAS). Starter not announced.",
    "items": [
+    {
+     "title": "NHL scoring leader Connor McDavid has a goal and 2 assists in Oilers' 4-2 win over Capitals",
+     "summary": "— NHL scoring leader Connor McDavid had a goal and two assists, Vasily Podkolzin added two goals and an assist and the Edmonton Oilers beat the Washington Capitals 4-2 on Thursday night for their third straight victory.",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/recap?gameId=401892851",
+     "date": "2026-12-04"
+    },
     {
      "title": "Edmonton in action against Washington after shootout victory",
      "summary": "Washington Capitals (13-12, in the Metropolitan Division) vs. Edmonton Oilers (19-7-4, in the Pacific Division)",
@@ -803,13 +808,6 @@
      "source": "ESPN",
      "url": "http://www.espn.com/nhl/recap?gameId=401892809",
      "date": "2026-11-28"
-    },
-    {
-     "title": "Oilers bring 4-game losing streak into matchup against the Kraken",
-     "summary": "Seattle Kraken (11-10-1, in the Pacific Division) vs. Edmonton Oilers (17-6-4, in the Pacific Division)",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/preview?gameId=401892809",
-     "date": "2026-11-26"
     }
    ],
    "injuries": [
@@ -824,6 +822,27 @@
    "headline": "The Panthers lost 4-1 at Boston on Sunday, their second straight loss, and fell to 9-7-2.",
    "game": "Next: Tue Nov 10, 7:30 PM ET at CBJ, Nationwide Arena (Disney+, ESPN+, HULU, SN). Starter not announced.",
    "items": [
+    {
+     "title": "Canadiens take losing streak into home matchup with the Panthers",
+     "summary": "Florida Panthers (17-9-3, in the Atlantic Division) vs. Montreal Canadiens (14-10-5, in the Atlantic Division)",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/preview?gameId=401892860",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Leafs' Sergei Bobrovsky makes 22 saves, falls in reunion with ex-team Panthers",
+     "summary": "Sergei Bobrovsky stopped 22 shots but lost 2-1 in his first game against the Panthers since departing for Toronto in free agency last summer.",
+     "source": "ESPN",
+     "url": "https://www.espn.com/nhl/story/_/id/50681606/leafs-sergei-bobrovsky-falls-reunion-ex-team-panthers",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Marchand scores on Florida's 1st shot on Bobrovsky in a 2-1 victory over the Maple Leafs",
+     "summary": "— Brad Marchand scored on Florida's first shot on former Panthers goalie Sergei Bobrovsky, and Seth Jones added a goal in a 2-1 victory over the Toronto Maple Leafs on Thursday night.",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/recap?gameId=401892843",
+     "date": "2026-12-04"
+    },
     {
      "title": "Panthers play the Maple Leafs after Tkachuk's 2-goal showing",
      "summary": "Florida Panthers (16-9-3, in the Atlantic Division) vs. Toronto Maple Leafs (11-14-4, in the Atlantic Division)",
@@ -858,27 +877,6 @@
      "source": "ESPN",
      "url": "http://www.espn.com/nhl/preview?gameId=401892811",
      "date": "2026-11-28"
-    },
-    {
-     "title": "Sam Bennett scores 200th career goal with 24 seconds left as Panthers beat Capitals 3-2",
-     "summary": "— Sam Bennett scored with 24 seconds remaining, the 200th goal of his career, and the Florida Panthers rallied past the Washington Capitals 3-2 on Friday.",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/recap?gameId=401892801",
-     "date": "2026-11-27"
-    },
-    {
-     "title": "Florida visits Washington in Eastern Conference action",
-     "summary": "Florida Panthers (14-8-3, in the Atlantic Division) vs. Washington Capitals (11-11, in the Metropolitan Division)",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/preview?gameId=401892801",
-     "date": "2026-11-26"
-    },
-    {
-     "title": "Marchand has 3 assists, Barkov scores in return and Panthers beat Senators 5-3",
-     "summary": "— Brad Marchand and Aleksander Barkov returned to the Florida lineup in style, with Marchand getting three assists and Barkov...",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/recap?gameId=401892784",
-     "date": "2026-11-26"
     }
    ],
    "injuries": [
@@ -890,6 +888,20 @@
    "headline": "The Kings lost 5-2 to the Penguins on Saturday and fell to 5-8-2.",
    "game": "Next: Tue Nov 10, 10:00 PM ET vs Nashville, Crypto.com Arena (ESPN+, Disney+, Hulu, SNE). Starter not announced.",
    "items": [
+    {
+     "title": "Mammoth visit the Kings in Western Conference action",
+     "summary": "Utah Mammoth (16-12-3, in the Central Division) vs. Los Angeles Kings (11-13-2, in the Pacific Division)",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/preview?gameId=401892869",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Wild goalie Jesper Wallstedt scores in 5-3 victory over the Kings",
+     "summary": "— Goalie Jesper Wallstedt scored into an empty net and made 20 saves in the Minnesota Wild's 5-3 victory over the Los Angeles Kings on Thursday night.",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/recap?gameId=401892854",
+     "date": "2026-12-04"
+    },
     {
      "title": "Kings take on the Wild on 4-game win streak",
      "summary": "Minnesota Wild (19-5-6, in the Central Division) vs. Los Angeles Kings (11-12-2, in the Pacific Division)",
@@ -931,20 +943,6 @@
      "source": "ESPN",
      "url": "http://www.espn.com/nhl/recap?gameId=401892804",
      "date": "2026-11-27"
-    },
-    {
-     "title": "Ducks play the Kings after Killorn's 2-goal showing",
-     "summary": "Los Angeles Kings (8-12-2, in the Pacific Division) vs. Anaheim Ducks (12-13-1, in the Pacific Division)",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/preview?gameId=401892804",
-     "date": "2026-11-26"
-    },
-    {
-     "title": "Kuemper makes 29 saves as Kings beat Canadiens 2-1; Larkin picks up an assist in Montreal debut",
-     "summary": "— Darcy Kuemper stopped 29 shots as the Los Angeles Kings spoiled Dylan Larkin’s debut with the Montreal Canadiens with a 2-1 victory Monday night.",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/recap?gameId=401892774",
-     "date": "2026-11-24"
     }
    ],
    "injuries": [
@@ -956,6 +954,34 @@
    "headline": "The Wild blew a two-goal lead and lost 4-3 in overtime to Tampa Bay before a three-game road trip.",
    "game": "Next: Tue Nov 10, 7:00 PM ET at MTL, Centre Bell (TSN2, RDS). Starter not announced.",
    "items": [
+    {
+     "title": "Flyers head into matchup against the Wild on losing streak",
+     "summary": "Philadelphia Flyers (10-15-6, in the Metropolitan Division) vs. Minnesota Wild (20-5-6, in the Central Division)",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/preview?gameId=401892868",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Wild's Quinn Hughes extends point streak to 14 games in return vs. Kings",
+     "summary": "Quinn Hughes, playing for the first time since Nov. 19, had an assist in his return Thursday night in the Wild's 5-3 win over the Kings.",
+     "source": "ESPN",
+     "url": "https://www.espn.com/nhl/story/_/id/50682641/wild-hughes-extends-point-streak-14-games-return-injury",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Wild's Jesper Wallstedt becomes 19th goalie in NHL history to score",
+     "summary": "Wild goalie Jesper Wallstedt said he figured \"might as well\" when he fired the puck into an empty net in a 5-3 win over the Kings on Thursday night.",
+     "source": "ESPN",
+     "url": "https://www.espn.com/nhl/story/_/id/50682600/wild-jesper-wallstedt-becomes-19th-goalie-nhl-history-score",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Wild goalie Jesper Wallstedt scores in 5-3 victory over the Kings",
+     "summary": "— Goalie Jesper Wallstedt scored into an empty net and made 20 saves in the Minnesota Wild's 5-3 victory over the Los Angeles Kings on Thursday night.",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/recap?gameId=401892854",
+     "date": "2026-12-04"
+    },
     {
      "title": "Wild's Quinn Hughes to return vs. Kings after missing 6 games",
      "summary": "Quinn Hughes will return for the Wild's road game against the Kings on Thursday after the star defenseman missed the past six games because of an undisclosed injury.",
@@ -983,34 +1009,6 @@
      "source": "ESPN",
      "url": "http://www.espn.com/nhl/preview?gameId=401892838",
      "date": "2026-11-30"
-    },
-    {
-     "title": "Kaiser's late goal lifts the Blackhawks past the Wild 3-2 for a fifth straight win",
-     "summary": "— Wyatt Kaiser scored the winning goal with less than four minutes to play, Teuvo Teravainen scored twice and added an assist, and the Chicago Blackhawks beat the Minnesota Wild 3-2 on Sunday.",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/recap?gameId=401892823",
-     "date": "2026-11-29"
-    },
-    {
-     "title": "Blackhawks host the Wild after Mangiapane's 2-goal game",
-     "summary": "Minnesota Wild (18-4-6, in the Central Division) vs. Chicago Blackhawks (10-14-2, in the Central Division)",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/preview?gameId=401892823",
-     "date": "2026-11-28"
-    },
-    {
-     "title": "Makar gets shootout winner as Avalanche overcome 3-goal, 3rd-period deficit to beat Wild 4-3",
-     "summary": "— Cale Makar was the lone scorer in the shootout, and the Colorado Avalanche rallied from a three-goal deficit in the third period for a 4-3 victory over the Minnesota Wild on Friday.",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/recap?gameId=401892803",
-     "date": "2026-11-28"
-    },
-    {
-     "title": "Avalanche visit the Wild after Toews' 2-goal game",
-     "summary": "Colorado Avalanche (14-7-3, in the Central Division) vs. Minnesota Wild (18-4-5, in the Central Division)",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/preview?gameId=401892803",
-     "date": "2026-11-26"
     }
    ],
    "injuries": [
@@ -1022,6 +1020,13 @@
    "headline": "The Canadiens won 4-2 in Toronto on Saturday to push their point streak to 10 games.",
    "game": "Next: Tue Nov 10, 7:00 PM ET vs Minnesota Wild, Centre Bell (MINNHL, RDS, TSN2, Wild+). Starter not announced.",
    "items": [
+    {
+     "title": "Canadiens take losing streak into home matchup with the Panthers",
+     "summary": "Florida Panthers (17-9-3, in the Atlantic Division) vs. Montreal Canadiens (14-10-5, in the Atlantic Division)",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/preview?gameId=401892860",
+     "date": "2026-12-04"
+    },
     {
      "title": "Sam O’Reilly breaks 3rd-period tie, injury-depleted Lightning beat Canadiens 2-1",
      "summary": "— Sam O’Reilly scored the go-ahead goal midway through the third period, Andrei Vasilevskiy stopped 21 shots and the injury-depleted Tampa Bay Lightning beat the slumping Montreal Canadiens 2-1 on Wednesday night.",
@@ -1070,13 +1075,6 @@
      "source": "ESPN",
      "url": "http://www.espn.com/nhl/recap?gameId=401892792",
      "date": "2026-11-26"
-    },
-    {
-     "title": "Center Dylan Larkin notches assist in 'emotional' debut with Montreal",
-     "summary": "Darcy Kuemper stopped 29 shots as the Kings spoiled Dylan Larkin's debut with the Canadiens with a 2-1 victory Monday night.",
-     "source": "ESPN",
-     "url": "https://www.espn.com/nhl/story/_/id/50579338/center-dylan-larkin-picks-assist-debut-montreal",
-     "date": "2026-11-24"
     }
    ],
    "injuries": [
@@ -1090,6 +1088,20 @@
    "headline": "The Devils (12-5-0) take a four-game win streak to Toronto after beating the Islanders 5-4 in overtime.",
    "game": "Next: Sun Nov 08, 7:00 PM ET at Toronto, Scotiabank Arena (MSGSN, NHLN, TSN4). Expected starter: Connor Hellebuyck (not confirmed).",
    "items": [
+    {
+     "title": "Devils bring 6-game win streak into matchup with the Penguins",
+     "summary": "New Jersey Devils (21-8, in the Metropolitan Division) vs. Pittsburgh Penguins (10-16-2, in the Metropolitan Division)",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/preview?gameId=401892862",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Hughes, Gritsyuk back Hellebuyck in the Devils' 5-1 win over the Senators",
+     "summary": "— Jack Hughes and Arseny Gritsyuk each had a goal and an assist, Connor Hellebuyck made 25 saves and the New Jersey Devils beat the Ottawa Senators 5-1 on Thursday night.",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/recap?gameId=401892844",
+     "date": "2026-12-04"
+    },
     {
      "title": "Devils take win streak into matchup with the Senators",
      "summary": "New Jersey Devils (20-8, in the Metropolitan Division) vs. Ottawa Senators (18-8-3, in the Atlantic Division)",
@@ -1131,23 +1143,10 @@
      "source": "ESPN",
      "url": "http://www.espn.com/nhl/preview?gameId=401892813",
      "date": "2026-11-28"
-    },
-    {
-     "title": "Connor Brown's third-period goal lifts Devils to a 5-3 comeback win over Flames",
-     "summary": "— Connor Brown scored the go-ahead goal off a scramble in front with 3:58 remaining to lead the New Jersey Devils to a come-from-behind 5-3 win over the Calgary Flames on Friday.",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/recap?gameId=401892796",
-     "date": "2026-11-27"
-    },
-    {
-     "title": "Devils host the Flames after shootout victory",
-     "summary": "Calgary Flames (11-13-2, in the Pacific Division) vs. New Jersey Devils (17-8, in the Metropolitan Division)",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/preview?gameId=401892796",
-     "date": "2026-11-26"
     }
    ],
    "injuries": [
+    "Amadeus Lombardi (out)",
     "Jesper Bratt (face, out)",
     "Brenden Dillon (suspension)",
     "Anthony Mantha (neck, IR)",
@@ -1158,6 +1157,20 @@
    "headline": "The Predators beat St. Louis 3-1 at home on Saturday for their fourth straight win.",
    "game": "Next: Tue Nov 10, 10:00 PM ET at Los Angeles Kings, Crypto.com Arena (Disney+, ESPN+, HULU, SNE). Starter not announced.",
    "items": [
+    {
+     "title": "Predators host the Blue Jackets after Stamkos' 2-goal game",
+     "summary": "Columbus Blue Jackets (11-14-1, in the Metropolitan Division) vs. Nashville Predators (15-7-6, in the Central Division)",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/preview?gameId=401892861",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Stamkos, Marchessault each score twice, Saros makes 11 stops, Predators beat Blackhawks 6-0",
+     "summary": "— Steven Stamkos had two goals and an assist, Jonathan Marchessault also scored twice, and the Nashville Predators beat the Chicago Blackhawks 6-0 on Thursday night.",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/recap?gameId=401892849",
+     "date": "2026-12-04"
+    },
     {
      "title": "Blackhawks visit the Predators on 6-game winning streak",
      "summary": "Chicago Blackhawks (12-14-2, in the Central Division) vs. Nashville Predators (14-7-6, in the Central Division)",
@@ -1199,20 +1212,6 @@
      "source": "ESPN",
      "url": "http://www.espn.com/nhl/recap?gameId=401892797",
      "date": "2026-11-27"
-    },
-    {
-     "title": "Predators try to extend home win streak, face the Mammoth",
-     "summary": "Utah Mammoth (13-10-3, in the Central Division) vs. Nashville Predators (13-6-5, in the Central Division)",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/preview?gameId=401892797",
-     "date": "2026-11-26"
-    },
-    {
-     "title": "Mavrik Bourque returns to Dallas and scores his first goal for Nashville in 3-1 win",
-     "summary": "— Mavrick Bourque scored his first goal for Nashville, getting it against the team that traded him nearly five months ago as the Predators beat Dallas 3-1 on...",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/recap?gameId=401892790",
-     "date": "2026-11-26"
     }
    ],
    "injuries": []
@@ -1221,6 +1220,20 @@
    "headline": "The Islanders blew a two-goal third-period lead and lost 5-4 in overtime to New Jersey on Saturday.",
    "game": "Next: Mon Nov 9, 10:00 PM ET at San Jose Sharks, SAP Center at San Jose (MSGSN, NBCSCA, TVAS). Starter not announced.",
    "items": [
+    {
+     "title": "Sharks bring losing streak into game against the Islanders",
+     "summary": "San Jose Sharks (12-17-2, in the Pacific Division) vs. New York Islanders (14-9-5, in the Metropolitan Division)",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/preview?gameId=401892855",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Holmstrom’s slick third-period goal and Sorokin's 34 saves lift Islanders past Flyers 3-2",
+     "summary": "— Simon Holmstrom scored the go-ahead goal in the third period, Ilya Sorokin made 34 saves to win in Philadelphia for the second time in a week and the New York Islanders edged the Flyers 3-2 on Thursday night.",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/recap?gameId=401892847",
+     "date": "2026-12-04"
+    },
     {
      "title": "Flyers take on the Islanders in division play",
      "summary": "New York Islanders (13-9-5, in the Metropolitan Division) vs. Philadelphia Flyers (10-14-6, in the Metropolitan Division)",
@@ -1262,20 +1275,6 @@
      "source": "ESPN",
      "url": "http://www.espn.com/nhl/recap?gameId=401892807",
      "date": "2026-11-28"
-    },
-    {
-     "title": "Islanders forward Kyle Palmieri (ACL, meniscus) out 6-8 months",
-     "summary": "Islanders forward Kyle Palmieri will miss the next six to eight months after suffering a torn ACL and meniscus in his right knee, the team announced Friday.",
-     "source": "ESPN",
-     "url": "https://www.espn.com/nhl/story/_/id/50612273/islanders-kyle-palmieri-acl-meniscus-6-8-months",
-     "date": "2026-11-27"
-    },
-    {
-     "title": "New York takes on Winnipeg following shootout win",
-     "summary": "Winnipeg Jets (13-9-4, in the Central Division) vs. New York Islanders (12-7-5, in the Metropolitan Division)",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/preview?gameId=401892807",
-     "date": "2026-11-26"
     }
    ],
    "injuries": [
@@ -1289,6 +1288,27 @@
    "headline": "The Rangers beat Seattle 4-3 on Saturday for their third straight win.",
    "game": "Next: Mon Nov 09, 8:00 PM ET at Edmonton Oilers, Rogers Place (MSG, SN+, TVAS). Starter not announced.",
    "items": [
+    {
+     "title": "Avalanche aim to keep win streak alive, visit the Rangers",
+     "summary": "Colorado Avalanche (18-7-3, in the Central Division) vs. New York Rangers (15-12-1, in the Metropolitan Division)",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/preview?gameId=401892865",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Rangers explode for first 10-goal game since 1998 in blowout of Sharks",
+     "summary": "J.T. Miller and Alexis Lafreniere had five points apiece, and the Rangers scored 10 goals in a game for the first time since November 1998 on Thursday in a 10-3 win over the Sharks.",
+     "source": "ESPN",
+     "url": "https://www.espn.com/nhl/story/_/id/50680852/rangers-explode-first-10-goal-game-98-rout-sharks",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "J.T. Miller and Alexis Lafrenière have 5 points apiece as the Rangers rout the Sharks 10-3",
+     "summary": "— J.T. Miller and Alexis Lafrenière matched their career highs with five points apiece, Mika Zibanejad had three to tie Mark Messier for fifth on the franchise's career scoring list and...",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/recap?gameId=401892846",
+     "date": "2026-12-04"
+    },
     {
      "title": "Sharks visit the Rangers, look to stop road losing streak",
      "summary": "San Jose Sharks (12-16-2, in the Pacific Division) vs. New York Rangers (14-12-1, in the Metropolitan Division)",
@@ -1323,30 +1343,10 @@
      "source": "ESPN",
      "url": "http://www.espn.com/nhl/preview?gameId=401892814",
      "date": "2026-11-28"
-    },
-    {
-     "title": "Mangiapane scores twice, Knight makes 30 saves to help Blackhawks edge Rangers 2-1",
-     "summary": "— Andrew Mangiapane scored two power-play goals in the first period, Spencer Knight made 30 saves and the Chicago Blackhawks held off the New York Rangers 2-1 on Friday night for their fourth straight victory.",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/recap?gameId=401892806",
-     "date": "2026-11-28"
-    },
-    {
-     "title": "Chicago hosts New York following Kantserov's 2-goal game",
-     "summary": "New York Rangers (13-10-1, in the Metropolitan Division) vs. Chicago Blackhawks (9-14-2, in the Central Division)",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/preview?gameId=401892806",
-     "date": "2026-11-26"
-    },
-    {
-     "title": "Dahlin scores 17 seconds into the game and the Sabres go on to a 5-1 win over the Rangers",
-     "summary": "— Rasmus Dahlin, Zach Benson and Jiri Kulich each had a goal and an assist to lead the Buffalo Sabres to a 5-1 win over the New York Rangers on Wednesday night.",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/recap?gameId=401892782",
-     "date": "2026-11-26"
     }
    ],
    "injuries": [
+    "Pavel Dorofeyev (out)",
     "Gabe Perreault (lower body, IR)",
     "Oliver Bjorkstrand (upper body, IR)",
     "Alberts Smits (upper body, IR)",
@@ -1360,6 +1360,20 @@
    "headline": "The Senators beat Utah 4-2 on Saturday on a late Nick Cousins goal.",
    "game": "Next: Tue Nov 10, 7:00 PM ET vs Washington Capitals, Canadian Tire Centre (MNMT, RDS2, TSN5). Starter not announced.",
    "items": [
+    {
+     "title": "Tampa Bay brings road win streak into game against Ottawa",
+     "summary": "Tampa Bay Lightning (17-8-2, in the Atlantic Division) vs. Ottawa Senators (18-9-3, in the Atlantic Division)",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/preview?gameId=401892864",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Hughes, Gritsyuk back Hellebuyck in the Devils' 5-1 win over the Senators",
+     "summary": "— Jack Hughes and Arseny Gritsyuk each had a goal and an assist, Connor Hellebuyck made 25 saves and the New Jersey Devils beat the Ottawa Senators 5-1 on Thursday night.",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/recap?gameId=401892844",
+     "date": "2026-12-04"
+    },
     {
      "title": "Devils take win streak into matchup with the Senators",
      "summary": "New Jersey Devils (20-8, in the Metropolitan Division) vs. Ottawa Senators (18-8-3, in the Atlantic Division)",
@@ -1401,20 +1415,6 @@
      "source": "ESPN",
      "url": "http://www.espn.com/nhl/recap?gameId=401892799",
      "date": "2026-11-27"
-    },
-    {
-     "title": "Atlantic Division foes meet when Tampa Bay hosts Ottawa",
-     "summary": "Ottawa Senators (16-7-3, in the Atlantic Division) vs. Tampa Bay Lightning (15-7-2, in the Atlantic Division)",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/preview?gameId=401892799",
-     "date": "2026-11-26"
-    },
-    {
-     "title": "Marchand has 3 assists, Barkov scores in return and Panthers beat Senators 5-3",
-     "summary": "— Brad Marchand and Aleksander Barkov returned to the Florida lineup in style, with Marchand getting three assists and Barkov...",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/recap?gameId=401892784",
-     "date": "2026-11-26"
     }
    ],
    "injuries": [
@@ -1425,6 +1425,20 @@
    "headline": "The Flyers (4-10-4) open a back-to-back in Calgary after a 3-2 loss to the Rangers, their fifth loss in six games.",
    "game": "Next: Sun Nov 08, 7:00 PM ET at Calgary, Scotiabank Saddledome (NBCSP, SNW). Expected starter: Dan Vladar (projected).",
    "items": [
+    {
+     "title": "Flyers head into matchup against the Wild on losing streak",
+     "summary": "Philadelphia Flyers (10-15-6, in the Metropolitan Division) vs. Minnesota Wild (20-5-6, in the Central Division)",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/preview?gameId=401892868",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Holmstrom’s slick third-period goal and Sorokin's 34 saves lift Islanders past Flyers 3-2",
+     "summary": "— Simon Holmstrom scored the go-ahead goal in the third period, Ilya Sorokin made 34 saves to win in Philadelphia for the second time in a week and the New York Islanders edged the Flyers 3-2 on Thursday night.",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/recap?gameId=401892847",
+     "date": "2026-12-04"
+    },
     {
      "title": "Wysh List: On Matvei Michkov and 'bad NHL teammates'",
      "summary": "Michkov is a Rorschach test on skates. Here's how situations like this have been navigated, and what comes next.",
@@ -1466,20 +1480,6 @@
      "source": "ESPN",
      "url": "https://www.espn.com/nhl/story/_/id/50627752/michkov-illness-delaying-return-flyers-lineup-benching",
      "date": "2026-11-29"
-    },
-    {
-     "title": "Islanders take on the Flyers in Metropolitan Division action",
-     "summary": "New York Islanders (12-8-5, in the Metropolitan Division) vs. Philadelphia Flyers (10-12-6, in the Metropolitan Division)",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/preview?gameId=401892818",
-     "date": "2026-11-28"
-    },
-    {
-     "title": "Flyers sit Matvei Michkov, due to 'internal team matter'",
-     "summary": "Flyers top scorer Matvei Michkov was out of Philadelphia's lineup Friday afternoon \"due to an internal team matter,\" the team announced.",
-     "source": "ESPN",
-     "url": "https://www.espn.com/nhl/story/_/id/50613799/flyers-sit-matvei-michkov-due-internal-team-matter",
-     "date": "2026-11-27"
     }
    ],
    "injuries": [
@@ -1490,6 +1490,13 @@
    "headline": "The Penguins (6-9-2) play at Anaheim on the second night of a back-to-back after a 5-2 win in Los Angeles ended a four-game skid.",
    "game": "Next: Sun Nov 08, 8:00 PM ET at Anaheim, Honda Center (Prime Video, SN, SN-PIT). Expected starter: Arturs Silovs.",
    "items": [
+    {
+     "title": "Devils bring 6-game win streak into matchup with the Penguins",
+     "summary": "New Jersey Devils (21-8, in the Metropolitan Division) vs. Pittsburgh Penguins (10-16-2, in the Metropolitan Division)",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/preview?gameId=401892862",
+     "date": "2026-12-04"
+    },
     {
      "title": "Penguins beat the Blues 3-2 to escape the Eastern Conference cellar",
      "summary": "— Ben Kindel broke a tie with 2:54 left and the Pittsburgh Penguins beat the St. Louis Blues 3-2 on Wednesday night to escape the Eastern Conference cellar.",
@@ -1538,13 +1545,6 @@
      "source": "ESPN",
      "url": "http://www.espn.com/nhl/recap?gameId=401892815",
      "date": "2026-11-29"
-    },
-    {
-     "title": "Maple Leafs visit the Penguins after Rielly's 2-goal game",
-     "summary": "Toronto Maple Leafs (10-14-3, in the Atlantic Division) vs. Pittsburgh Penguins (8-15-2, in the Metropolitan Division)",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/preview?gameId=401892815",
-     "date": "2026-11-28"
     }
    ],
    "injuries": [
@@ -1559,6 +1559,20 @@
    "headline": "The Kraken lost 4-3 to the Rangers at home on Saturday after a late comeback fell short.",
    "game": "Next: Thu Nov 12, 12:00 PM ET vs Carolina Hurricanes, Veikkaus Arena in Helsinki (CARNHL, HHN, KONG, NHLN, Prime Video, SN+, TVAS). Starter not announced.",
    "items": [
+    {
+     "title": "Ducks bring losing streak into home matchup against the Kraken",
+     "summary": "Seattle Kraken (13-11-2, in the Pacific Division) vs. Anaheim Ducks (12-15-2, in the Pacific Division)",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/preview?gameId=401892858",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Kraken score 4 goals early and hold off Stars 4-3",
+     "summary": "— Brandon Montour, Jordan Eberle, Ryan Winterton and Mackie Samoskevich scored in the first 25 minutes and the Seattle Kraken held off the Dallas Stars 4-3 on Thursday night.",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/recap?gameId=401892852",
+     "date": "2026-12-04"
+    },
     {
      "title": "Dallas visits Seattle after Johnston's hat trick",
      "summary": "Dallas Stars (17-8-2, in the Central Division) vs. Seattle Kraken (12-11-2, in the Pacific Division)",
@@ -1600,20 +1614,6 @@
      "source": "ESPN",
      "url": "http://www.espn.com/nhl/preview?gameId=401892837",
      "date": "2026-11-30"
-    },
-    {
-     "title": "Leon Draisaitl scores overtime goal to lift Edmonton Oilers to 3-2 win over Seattle Kraken",
-     "summary": "— Leon Draisaitl scored about eight seconds into overtime and the Edmonton Oilers overcame a two-goal, third-period deficit to beat the Seattle Kraken 3-2 on Saturday night and snap...",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/recap?gameId=401892822",
-     "date": "2026-11-29"
-    },
-    {
-     "title": "Kraken take on the Oilers following Kakko's 2-goal showing",
-     "summary": "Edmonton Oilers (17-7-4, in the Pacific Division) vs. Seattle Kraken (12-10-1, in the Pacific Division)",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/preview?gameId=401892822",
-     "date": "2026-11-28"
     }
    ],
    "injuries": [
@@ -1628,6 +1628,27 @@
    "headline": "The Sharks lost 4-3 in Dallas for their fifth straight loss and return home to face the Islanders.",
    "game": "Next: Mon Nov 09, 10:00 PM ET vs NYI, SAP Center at San Jose (NBCSCA, MSGSN). Starter not announced.",
    "items": [
+    {
+     "title": "Sharks bring losing streak into game against the Islanders",
+     "summary": "San Jose Sharks (12-17-2, in the Pacific Division) vs. New York Islanders (14-9-5, in the Metropolitan Division)",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/preview?gameId=401892855",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Rangers explode for first 10-goal game since 1998 in blowout of Sharks",
+     "summary": "J.T. Miller and Alexis Lafreniere had five points apiece, and the Rangers scored 10 goals in a game for the first time since November 1998 on Thursday in a 10-3 win over the Sharks.",
+     "source": "ESPN",
+     "url": "https://www.espn.com/nhl/story/_/id/50680852/rangers-explode-first-10-goal-game-98-rout-sharks",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "J.T. Miller and Alexis Lafrenière have 5 points apiece as the Rangers rout the Sharks 10-3",
+     "summary": "— J.T. Miller and Alexis Lafrenière matched their career highs with five points apiece, Mika Zibanejad had three to tie Mark Messier for fifth on the franchise's career scoring list and...",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/recap?gameId=401892846",
+     "date": "2026-12-04"
+    },
     {
      "title": "Sharks visit the Rangers, look to stop road losing streak",
      "summary": "San Jose Sharks (12-16-2, in the Pacific Division) vs. New York Rangers (14-12-1, in the Metropolitan Division)",
@@ -1662,27 +1683,6 @@
      "source": "ESPN",
      "url": "http://www.espn.com/nhl/preview?gameId=401892820",
      "date": "2026-11-28"
-    },
-    {
-     "title": "Sharks beat Vegas 4-1 for franchise’s first regulation win over Golden Knights at SAP Center",
-     "summary": "— Yaroslav Askarov made 27 saves and the San Jose Sharks beat Vegas 4-1 on Friday for the franchise’s first regulation victory over the Golden Knights at SAP Center.",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/recap?gameId=401892805",
-     "date": "2026-11-28"
-    },
-    {
-     "title": "Golden Knights take on the Sharks after Connelly's 2-goal showing",
-     "summary": "Vegas Golden Knights (15-6-5, in the Pacific Division) vs. San Jose Sharks (11-14-2, in the Pacific Division)",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/preview?gameId=401892805",
-     "date": "2026-11-26"
-    },
-    {
-     "title": "Cutter Gauthier scores again to help the Ducks rout the Sharks 7-0",
-     "summary": "— Cutter Gauthier scored his 23rd goal of the season to tie for the NHL lead, Laurent Brossoit made 22 saves and the Anaheim Ducks routed the San Jose Sharks 7-0 on Wednesday night to end a four-game losing streak.",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/recap?gameId=401892793",
-     "date": "2026-11-26"
     }
    ],
    "injuries": [
@@ -1696,6 +1696,13 @@
    "headline": "The Blues lost 3-1 at Nashville on Saturday for their third straight loss.",
    "game": "Next: Tue Nov 10, 8:00 PM ET vs Detroit Red Wings, Enterprise Center (HBO MAX, SN+, TNT). Starter not announced.",
    "items": [
+    {
+     "title": "Blues take on the Blackhawks in division play",
+     "summary": "Chicago Blackhawks (12-15-2, in the Central Division) vs. St. Louis Blues (14-11-3, in the Central Division)",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/preview?gameId=401892856",
+     "date": "2026-12-04"
+    },
     {
      "title": "Penguins beat the Blues 3-2 to escape the Eastern Conference cellar",
      "summary": "— Ben Kindel broke a tie with 2:54 left and the Pittsburgh Penguins beat the St. Louis Blues 3-2 on Wednesday night to escape the Eastern Conference cellar.",
@@ -1744,13 +1751,6 @@
      "source": "ESPN",
      "url": "http://www.espn.com/nhl/recap?gameId=401892785",
      "date": "2026-11-26"
-    },
-    {
-     "title": "Joel Hofer supplants Jordan Binnington as Blues' starting goaltender",
-     "summary": "Jordan Binnington backstopped the St. Louis Blues to the Stanley Cup in 2019 and",
-     "source": "ESPN",
-     "url": "https://www.espn.com/nhl/story/_/id/50586281/joel-hofer-supplants-jordan-binnington-blues-starting-goaltender",
-     "date": "2026-11-24"
     }
    ],
    "injuries": [
@@ -1763,6 +1763,13 @@
    "headline": "The Lightning beat Minnesota 4-3 in overtime on Saturday and play at Winnipeg on Sunday on the back end of a back-to-back.",
    "game": "Next: Sun Nov 08, 6:00 PM ET at WPG, Canada Life Centre (TSN3, The Spot). Andrei Vasilevskiy projected to start.",
    "items": [
+    {
+     "title": "Tampa Bay brings road win streak into game against Ottawa",
+     "summary": "Tampa Bay Lightning (17-8-2, in the Atlantic Division) vs. Ottawa Senators (18-9-3, in the Atlantic Division)",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/preview?gameId=401892864",
+     "date": "2026-12-04"
+    },
     {
      "title": "Sam O’Reilly breaks 3rd-period tie, injury-depleted Lightning beat Canadiens 2-1",
      "summary": "— Sam O’Reilly scored the go-ahead goal midway through the third period, Andrei Vasilevskiy stopped 21 shots and the injury-depleted Tampa Bay Lightning beat the slumping Montreal Canadiens 2-1 on Wednesday night.",
@@ -1811,13 +1818,6 @@
      "source": "ESPN",
      "url": "http://www.espn.com/nhl/recap?gameId=401892783",
      "date": "2026-11-26"
-    },
-    {
-     "title": "Lightning forward Conor Geekie out 4-5 months after undergoing shoulder surgery",
-     "summary": "Lightning forward Conor Geekie is expected to miss the next four to five months after undergoing shoulder surgery.",
-     "source": "ESPN",
-     "url": "https://www.espn.com/nhl/story/_/id/50583955/lightning-conor-geekie-4-5-months-shoulder-surgery",
-     "date": "2026-11-24"
     }
    ],
    "injuries": [
@@ -1835,6 +1835,20 @@
    "headline": "The Mammoth lost 4-2 in Ottawa on Saturday to finish a five-game road trip 2-2-1.",
    "game": "Next: Wed Nov 11, 9:30 PM ET at Vegas Golden Knights, T-Mobile Arena (HBO MAX, TNT, truTV). Starter not announced.",
    "items": [
+    {
+     "title": "Mammoth visit the Kings in Western Conference action",
+     "summary": "Utah Mammoth (16-12-3, in the Central Division) vs. Los Angeles Kings (11-13-2, in the Pacific Division)",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/preview?gameId=401892869",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Defenseman Shea Theodore scores twice in the Golden Knights' 6-1 win over the Mammoth",
+     "summary": "— Defenseman Shea Theodore scored twice to help the Vegas Golden Knights beat the Utah Mammoth 6-1 on Thursday night.",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/recap?gameId=401892853",
+     "date": "2026-12-04"
+    },
     {
      "title": "Mammoth visit the Golden Knights after Keller's 2-goal game",
      "summary": "Utah Mammoth (16-11-3, in the Central Division) vs. Vegas Golden Knights (16-7-6, in the Pacific Division)",
@@ -1876,24 +1890,10 @@
      "source": "ESPN",
      "url": "http://www.espn.com/nhl/recap?gameId=401892819",
      "date": "2026-11-29"
-    },
-    {
-     "title": "Mammoth take on the Stars after Lee's 2-goal game",
-     "summary": "Utah Mammoth (14-10-3, in the Central Division) vs. Dallas Stars (15-8-2, in the Central Division)",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/preview?gameId=401892819",
-     "date": "2026-11-28"
-    },
-    {
-     "title": "Trocheck's shootout goal lifts Mammoth to a 6-5 win over the Predators",
-     "summary": "— Vincent Trocheck scored the only goal of the shootout and the Utah Mammoth beat the Nashville Predators 6-5 on Friday.",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/recap?gameId=401892797",
-     "date": "2026-11-27"
     }
    ],
    "injuries": [
-    "Daniil But (day-to-day)",
+    "Kailer Yamamoto (out)",
     "Nate Schmidt (upper body, IR)",
     "Mikhail Sergachev (lower body, IR)",
     "Michael Carcone (IR)",
@@ -1906,6 +1906,13 @@
    "headline": "The Canucks lost 4-2 in Edmonton on Saturday for their fifth straight loss and are 3-15-1.",
    "game": "Next: Mon Nov 9, 9:30 PM ET vs Philadelphia, Rogers Arena (NBCSP, SN+). Starter not announced.",
    "items": [
+    {
+     "title": "Canucks host the Sabres on losing streak",
+     "summary": "Buffalo Sabres (12-11-5, in the Atlantic Division) vs. Vancouver Canucks (6-22-2, in the Pacific Division)",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/preview?gameId=401892857",
+     "date": "2026-12-04"
+    },
     {
      "title": "Logan Thompson makes 23 saves, Cole Hutson scores again as Capitals blank Canucks 3-0",
      "summary": "— Logan Thompson made 23 saves and Cole Hutson's second-period goal was enough to send the Washington Capitals past the Vancouver Canucks 3-0 on Tuesday night.",
@@ -1954,13 +1961,6 @@
      "source": "ESPN",
      "url": "http://www.espn.com/nhl/recap?gameId=401892789",
      "date": "2026-11-26"
-    },
-    {
-     "title": "Rookie Roman Kantserov posts first NHL hat trick in Chicago Blackhawks' victory",
-     "summary": "Roman Kantserov recorded his first NHL hat trick and added an assist as the Blackhawks used a four-goal first period to top the Canucks 6-3 on Sunday.",
-     "source": "ESPN",
-     "url": "https://www.espn.com/nhl/story/_/id/50570456/fueled-kantserov-1st-hat-trick-blackhawks-top-canucks",
-     "date": "2026-11-23"
     }
    ],
    "injuries": [
@@ -1978,6 +1978,20 @@
    "headline": "In progress at 5 PM ET: Vegas led Buffalo 1-0 on a Mitch Marner goal. The Golden Knights finish a road trip at Buffalo on Sunday after a 2-1 win at Detroit on Thursday.",
    "game": "Next: Sun Nov 08, 3:30 PM ET at BUF, KeyBank Center (MSG-B, SCRIPPS, SN1, TVAS). Carter Hart projected to start.",
    "items": [
+    {
+     "title": "Golden Knights take on the Jets after Theodore's 2-goal game",
+     "summary": "Winnipeg Jets (14-11-5, in the Central Division) vs. Vegas Golden Knights (17-7-6, in the Pacific Division)",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/preview?gameId=401892867",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "Defenseman Shea Theodore scores twice in the Golden Knights' 6-1 win over the Mammoth",
+     "summary": "— Defenseman Shea Theodore scored twice to help the Vegas Golden Knights beat the Utah Mammoth 6-1 on Thursday night.",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/recap?gameId=401892853",
+     "date": "2026-12-04"
+    },
     {
      "title": "Mammoth visit the Golden Knights after Keller's 2-goal game",
      "summary": "Utah Mammoth (16-11-3, in the Central Division) vs. Vegas Golden Knights (16-7-6, in the Pacific Division)",
@@ -2019,20 +2033,6 @@
      "source": "ESPN",
      "url": "http://www.espn.com/nhl/recap?gameId=401892805",
      "date": "2026-11-28"
-    },
-    {
-     "title": "Golden Knights take on the Sharks after Connelly's 2-goal showing",
-     "summary": "Vegas Golden Knights (15-6-5, in the Pacific Division) vs. San Jose Sharks (11-14-2, in the Pacific Division)",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/preview?gameId=401892805",
-     "date": "2026-11-26"
-    },
-    {
-     "title": "Connelly, Eichel power the Golden Knights past the Oilers 5-3 as Edmonton skid continues",
-     "summary": "— Trevor Connelly had two goals and an assist, Jack Eichel also scored twice, and the Vegas Golden Knights beat the Edmonton Oilers 5-3 on Tuesday night in a battle between the top two teams in the Pacific Division.",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/recap?gameId=401892780",
-     "date": "2026-11-25"
     }
    ],
    "injuries": [
@@ -2045,6 +2045,13 @@
    "headline": "The Jets host Tampa Bay on Sunday after a 6-2 win over Vancouver on Thursday.",
    "game": "Next: Sun Nov 08, 6:00 PM ET vs TBL, Canada Life Centre (TSN3, The Spot). Stuart Skinner projected to start.",
    "items": [
+    {
+     "title": "Golden Knights take on the Jets after Theodore's 2-goal game",
+     "summary": "Winnipeg Jets (14-11-5, in the Central Division) vs. Vegas Golden Knights (17-7-6, in the Pacific Division)",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/preview?gameId=401892867",
+     "date": "2026-12-04"
+    },
     {
      "title": "Guenther has lone shootout goal to lift the Mammoth past the Jets, 6-5",
      "summary": "— Dylan Guenther beat Stuart Skinner between the legs for the lone shootout goal and the Utah Mammoth outlasted the Winnipeg Jets 6-5 on Wednesday night.",
@@ -2093,13 +2100,6 @@
      "source": "ESPN",
      "url": "http://www.espn.com/nhl/preview?gameId=401892813",
      "date": "2026-11-28"
-    },
-    {
-     "title": "Connor scores twice and the Jets beat the Islanders 3-1 for 3rd straight win",
-     "summary": "— Kyle Connor had two goals and an assist and the Winnipeg Jets extended their winning streak to three games with a 3-1 victory over the New York Islanders on Friday night.",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/recap?gameId=401892807",
-     "date": "2026-11-28"
     }
    ],
    "injuries": [
@@ -2113,6 +2113,20 @@
    "headline": "The Capitals beat Florida 4-3 at home on Saturday to end a two-game losing streak.",
    "game": "Next: Tue Nov 10, 7:00 PM ET at Ottawa Senators, Canadian Tire Centre (MNMT, RDS2, TSN5). Starter not announced.",
    "items": [
+    {
+     "title": "Flames host the Capitals, look to stop home skid",
+     "summary": "Washington Capitals (13-13, in the Metropolitan Division) vs. Calgary Flames (12-16-2, in the Pacific Division)",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/preview?gameId=401892863",
+     "date": "2026-12-04"
+    },
+    {
+     "title": "NHL scoring leader Connor McDavid has a goal and 2 assists in Oilers' 4-2 win over Capitals",
+     "summary": "— NHL scoring leader Connor McDavid had a goal and two assists, Vasily Podkolzin added two goals and an assist and the Edmonton Oilers beat the Washington Capitals 4-2 on Thursday night for their third straight victory.",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/recap?gameId=401892851",
+     "date": "2026-12-04"
+    },
     {
      "title": "Edmonton in action against Washington after shootout victory",
      "summary": "Washington Capitals (13-12, in the Metropolitan Division) vs. Edmonton Oilers (19-7-4, in the Pacific Division)",
@@ -2154,20 +2168,6 @@
      "source": "ESPN",
      "url": "http://www.espn.com/nhl/recap?gameId=401892817",
      "date": "2026-11-29"
-    },
-    {
-     "title": "St. Louis plays Washington after Holloway's 2-goal game",
-     "summary": "Washington Capitals (11-12, in the Metropolitan Division) vs. St. Louis Blues (14-9-3, in the Central Division)",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/preview?gameId=401892817",
-     "date": "2026-11-28"
-    },
-    {
-     "title": "Sam Bennett scores 200th career goal with 24 seconds left as Panthers beat Capitals 3-2",
-     "summary": "— Sam Bennett scored with 24 seconds remaining, the 200th goal of his career, and the Florida Panthers rallied past the Washington Capitals 3-2 on Friday.",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/recap?gameId=401892801",
-     "date": "2026-11-27"
     }
    ],
    "injuries": [

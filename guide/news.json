@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T09:00:01-05:00",
+ "updated": "2026-12-04T17:00:02-05:00",
  "edition": "Pre-game",
  "teams": {
   "BOS": {
@@ -64,9 +64,9 @@
     }
    ],
    "injuries": [
-    "Casey Mittelstadt (day-to-day)",
-    "Elias Lindholm (wrist, IR)",
-    "David Pastrnak (lower body, IR)"
+    "Casey Mittelstadt (lower body, day-to-day)",
+    "David Pastrnak (lower body, IR)",
+    "Elias Lindholm (wrist, IR)"
    ]
   },
   "TOR": {
@@ -204,7 +204,6 @@
    ],
    "injuries": [
     "Roger McQueen (day-to-day)",
-    "Leo Carlsson (upper body, IR)",
     "A.J. Greer (upper body, IR)"
    ]
   },
@@ -337,8 +336,8 @@
     }
    ],
    "injuries": [
-    "Andrei Svechnikov (out)",
-    "Nikolaj Ehlers (lower body, out)"
+    "Nikolaj Ehlers (day-to-day)",
+    "Andrei Svechnikov (day-to-day)"
    ]
   },
   "CBJ": {
@@ -403,7 +402,7 @@
     }
    ],
    "injuries": [
-    "Denton Mateychuk (out)",
+    "Denton Mateychuk (day-to-day)",
     "Conor Garland (IR)",
     "Mathieu Olivier (out)"
    ]
@@ -470,7 +469,7 @@
     }
    ],
    "injuries": [
-    "Brennan Othmann (out)",
+    "Brennan Othmann (day-to-day)",
     "Jonathan Huberdeau (undisclosed, IR)",
     "Kevin Bahl (IR)"
    ]
@@ -604,7 +603,7 @@
     }
    ],
    "injuries": [
-    "Fedor Svechkov (out)",
+    "Fedor Svechkov (day-to-day)",
     "Zachary L'Heureux (upper body, IR)",
     "Martin Necas (out)",
     "Nathan MacKinnon (lower body, IR)",
@@ -742,10 +741,10 @@
     }
    ],
    "injuries": [
-    "Michael Rasmussen (day-to-day)",
+    "Michael Rasmussen (out)",
+    "William Wallinder (upper body, day-to-day)",
+    "Mason Appleton (day-to-day)",
     "Simon Edvinsson (IR)",
-    "William Wallinder (upper body, out)",
-    "Mason Appleton (out)",
     "Sam Montembeault (lower body, IR)"
    ]
   },
@@ -1078,7 +1077,7 @@
     }
    ],
    "injuries": [
-    "Kaiden Guhle (day-to-day)",
+    "Kaiden Guhle (out)",
     "Zack Bolduc (day-to-day)",
     "Mike Matheson (lower body, IR)",
     "Chris Kreider (IR)"
@@ -1146,11 +1145,11 @@
     }
    ],
    "injuries": [
+    "Jesper Bratt (face, IR)",
+    "Johnathan Kovacevic (ankle, IR)",
     "Amadeus Lombardi (out)",
-    "Jesper Bratt (face, out)",
-    "Brenden Dillon (suspension)",
     "Anthony Mantha (neck, IR)",
-    "Johnathan Kovacevic (ankle, IR)"
+    "Brenden Dillon (out)"
    ]
   },
   "NSH": {
@@ -1214,7 +1213,10 @@
      "date": "2026-11-27"
     }
    ],
-   "injuries": []
+   "injuries": [
+    "Jack Drury (dtd)",
+    "Ross Colton (dtd)"
+   ]
   },
   "NYI": {
    "headline": "The Islanders blew a two-goal third-period lead and lost 5-4 in overtime to New Jersey on Saturday.",
@@ -1278,9 +1280,9 @@
     }
    ],
    "injuries": [
+    "Ryan Pulock (out)",
     "Anthony Duclair (lower body, IR)",
     "Kyle Palmieri (IR)",
-    "Ryan Pulock (shoulder, out)",
     "Alexander Romanov (IR)"
    ]
   },
@@ -1346,14 +1348,14 @@
     }
    ],
    "injuries": [
-    "Pavel Dorofeyev (out)",
+    "Adam Fox (day-to-day)",
+    "Pavel Dorofeyev (day-to-day)",
     "Gabe Perreault (lower body, IR)",
     "Oliver Bjorkstrand (upper body, IR)",
     "Alberts Smits (upper body, IR)",
     "Joe Veleno (lower body, IR)",
     "Igor Shesterkin (IR)",
-    "Aidan Thompson (IR)",
-    "Adam Sykora (IR)"
+    "Aidan Thompson (IR)"
    ]
   },
   "OTT": {
@@ -1548,10 +1550,9 @@
     }
    ],
    "injuries": [
-    "Connor Dewar (day-to-day)",
+    "Elmer Soderblom (upper body, IR)",
     "Egor Chinakhov (IR)",
     "Nick Robertson (IR)",
-    "Elmer Soderblom (upper body, IR)",
     "Ryan Graves (lower body, IR)"
    ]
   },
@@ -1620,7 +1621,6 @@
     "Berkly Catton (IR)",
     "Bobby McMann (IR)",
     "Philipp Grubauer (IR)",
-    "Jake O'Brien (lower body, IR)",
     "Jared McCann (lower body, IR)"
    ]
   },
@@ -1686,7 +1686,6 @@
     }
    ],
    "injuries": [
-    "Kiefer Sherwood (upper body, IR)",
     "Igor Chernyshov (upper body, IR)",
     "Quentin Musty (upper body, IR)",
     "Kyle Keyser (upper body, IR)"
@@ -1893,7 +1892,7 @@
     }
    ],
    "injuries": [
-    "Kailer Yamamoto (out)",
+    "Kailer Yamamoto (day-to-day)",
     "Nate Schmidt (upper body, IR)",
     "Mikhail Sergachev (lower body, IR)",
     "Michael Carcone (IR)",
@@ -2036,9 +2035,8 @@
     }
    ],
    "injuries": [
-    "Noah Hanifin (out)",
-    "Trevor Connelly (dtd)",
-    "Mark Stone (dtd)"
+    "Mark Stone (out)",
+    "Noah Hanifin (out)"
    ]
   },
   "WPG": {
@@ -2103,8 +2101,8 @@
     }
    ],
    "injuries": [
-    "Dylan DeMelo (lower body, IR)",
     "Isak Rosen (IR)",
+    "Dylan DeMelo (lower body, IR)",
     "Vladislav Namestnikov (IR)",
     "Nick Bjugstad (pectoral, IR)"
    ]

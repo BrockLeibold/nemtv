@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T17:00:01-05:00",
+ "updated": "2026-12-06T09:00:01-05:00",
  "teams": {
   "BOS": {
    "name": "Boston Bruins",
@@ -378,7 +378,7 @@
    "coach": "Jim Hiller",
    "gm": "John Chayka",
    "captain": 8479318,
-   "linesAsOf": "DailyFaceoff Dec 4",
+   "linesAsOf": "DailyFaceoff Dec 5",
    "lines": [
     [
      8477426,
@@ -386,7 +386,7 @@
      8478458
     ],
     [
-     8486067,
+     8478057,
      8475166,
      8477939
     ],
@@ -420,6 +420,7 @@
     8475683
    ],
    "out": [
+    8486067,
     8475690,
     8484287,
     8477425,
@@ -956,7 +957,7 @@
     ]
    ],
    "goalies": [
-    8481551,
+    8480045,
     8479312
    ],
    "out": [
@@ -1005,7 +1006,7 @@
    "coach": "Rod Brind'Amour",
    "captain": 8473533,
    "detail": "news",
-   "linesAsOf": "DailyFaceoff Dec 4",
+   "linesAsOf": "DailyFaceoff Dec 5",
    "lines": [
     [
      8477478,
@@ -1047,8 +1048,8 @@
     8481611
    ],
    "out": [
-    8480830,
-    8477940
+    8477940,
+    8480830
    ],
    "players": {
     "8473533": {
@@ -1080,7 +1081,7 @@
    "coach": "Rick Bowness",
    "captain": null,
    "detail": "news",
-   "linesAsOf": "DailyFaceoff Dec 5",
+   "linesAsOf": "DailyFaceoff Dec 6",
    "lines": [
     [
      8482720,
@@ -1122,8 +1123,8 @@
     8482982
    ],
    "out": [
-    8478856,
-    8479671
+    8479671,
+    8478856
    ],
    "players": {
     "8477497": {
@@ -1251,7 +1252,7 @@
    "coach": "Jeff Blashill",
    "captain": 8484144,
    "detail": "news",
-   "linesAsOf": "DailyFaceoff Dec 4",
+   "linesAsOf": "DailyFaceoff Dec 5",
    "lines": [
     [
      8478233,
@@ -1289,8 +1290,8 @@
     ]
    ],
    "goalies": [
-    8482123,
-    8481519
+    8481519,
+    8482123
    ],
    "out": [
     8474141,
@@ -1327,7 +1328,7 @@
    "coach": "Jared Bednar",
    "captain": 8476455,
    "detail": "news",
-   "linesAsOf": "DailyFaceoff Dec 4",
+   "linesAsOf": "DailyFaceoff Dec 5",
    "lines": [
     [
      8477476,
@@ -1337,11 +1338,11 @@
     [
      8476455,
      8475172,
-     8478462
+     8480039
     ],
     [
      8475768,
-     8482768,
+     8478462,
      8481550
     ],
     [
@@ -1369,8 +1370,9 @@
     8484996
    ],
    "out": [
+    8482768,
+    8478406,
     8482742,
-    8480039,
     8477492,
     8476312,
     8484149
@@ -1399,7 +1401,7 @@
    "coach": "Glen Gulutzan",
    "captain": 8473994,
    "detail": "news",
-   "linesAsOf": "DailyFaceoff Dec 4",
+   "linesAsOf": "DailyFaceoff Dec 5",
    "lines": [
     [
      8480027,
@@ -1525,10 +1527,10 @@
     8480193
    ],
    "out": [
+    8479992,
     8482171,
     8482762,
     8478891,
-    8479992,
     8478470
    ],
    "players": {
@@ -1679,7 +1681,7 @@
    "coach": "Paul Maurice",
    "captain": 8477493,
    "detail": "news",
-   "linesAsOf": "DailyFaceoff Dec 5",
+   "linesAsOf": "DailyFaceoff Dec 6",
    "lines": [
     [
      8480801,
@@ -1764,7 +1766,7 @@
    "coach": "Peter Laviolette",
    "captain": 8474563,
    "detail": "news",
-   "linesAsOf": "DailyFaceoff Dec 4",
+   "linesAsOf": "DailyFaceoff Dec 5",
    "lines": [
     [
      8478550,
@@ -1847,7 +1849,7 @@
    "coach": "John Hynes",
    "captain": 8474716,
    "detail": "news",
-   "linesAsOf": "DailyFaceoff Dec 4",
+   "linesAsOf": "DailyFaceoff Dec 5",
    "lines": [
     [
      8478864,
@@ -1860,14 +1862,14 @@
      8485702
     ],
     [
-     8478508,
+     8473422,
      8477446,
      8481553
     ],
     [
      8475220,
      8481477,
-     8473422
+     8475752
     ]
    ],
    "pairs": [
@@ -1889,6 +1891,7 @@
     8479406
    ],
    "out": [
+    8478508,
     8476874,
     8483525
    ],
@@ -1932,7 +1935,7 @@
    "coach": "Martin St. Louis",
    "captain": 8480018,
    "detail": "news",
-   "linesAsOf": "DailyFaceoff Dec 5",
+   "linesAsOf": "DailyFaceoff Dec 6",
    "lines": [
     [
      8481540,
@@ -1970,12 +1973,12 @@
     ]
    ],
    "goalies": [
-    8484170,
-    8482487
+    8482487,
+    8484170
    ],
    "out": [
-    8482737,
     8482087,
+    8482737,
     8476875,
     8475184
    ],
@@ -2080,7 +2083,7 @@
    "coach": "Andrew Brunette",
    "captain": 8474600,
    "detail": "news",
-   "linesAsOf": "DailyFaceoff Dec 5",
+   "linesAsOf": "DailyFaceoff Dec 6",
    "lines": [
     [
      8474564,
@@ -2118,10 +2121,12 @@
     ]
    ],
    "goalies": [
-    8477424,
-    8481020
+    8481020,
+    8477424
    ],
-   "out": [],
+   "out": [
+    8475799
+   ],
    "players": {
     "8476539": {
      "status": "Day-to-day",
@@ -2237,7 +2242,7 @@
    "coach": "Mike Sullivan",
    "captain": 8476468,
    "detail": "news",
-   "linesAsOf": "DailyFaceoff Dec 4",
+   "linesAsOf": "DailyFaceoff Dec 5",
    "lines": [
     [
      8481789,
@@ -2263,15 +2268,15 @@
    "pairs": [
     [
      8478882,
-     8479323
-    ],
-    [
-     8477969,
      8480434
     ],
     [
-     8482666,
+     8477969,
      8482073
+    ],
+    [
+     8481525,
+     8482666
     ]
    ],
    "goalies": [
@@ -2279,6 +2284,7 @@
     8476914
    ],
    "out": [
+    8479323,
     8481604,
     8484210,
     8477416,
@@ -2330,7 +2336,7 @@
    "coach": "Travis Green",
    "captain": 8478469,
    "detail": "news",
-   "linesAsOf": "DailyFaceoff Dec 5",
+   "linesAsOf": "DailyFaceoff Dec 6",
    "lines": [
     [
      8480188,
@@ -2368,8 +2374,8 @@
     ]
    ],
    "goalies": [
-    8476999,
-    8481035
+    8481035,
+    8476999
    ],
    "out": [
     8482667
@@ -2414,7 +2420,7 @@
    "coach": "Rick Tocchet",
    "captain": 8476461,
    "detail": "news",
-   "linesAsOf": "DailyFaceoff Dec 4",
+   "linesAsOf": "DailyFaceoff Dec 5",
    "lines": [
     [
      8482159,
@@ -2452,11 +2458,12 @@
     ]
    ],
    "goalies": [
-    8478435,
-    8479361
+    8479361,
+    8482783
    ],
    "out": [
     8478569,
+    8478435,
     8483733
    ],
    "players": {
@@ -2527,8 +2534,8 @@
     ]
    ],
    "goalies": [
-    8481668,
-    8483703
+    8483703,
+    8481668
    ],
    "out": [
     8481725,
@@ -2824,8 +2831,8 @@
    "lines": [
     [
      8477404,
-     8484770,
-     8478010
+     8478010,
+     8482201
     ],
     [
      8481624,
@@ -2833,14 +2840,14 @@
      8476826
     ],
     [
-     8481720,
-     8483752,
-     8482201
-    ],
-    [
      8479705,
      8482518,
      8477149
+    ],
+    [
+     8482663,
+     8483752,
+     8481592
     ]
    ],
    "pairs": [
@@ -2863,8 +2870,9 @@
    ],
    "out": [
     8476453,
-    8475167,
     8478519,
+    8484770,
+    8475167,
     8479542,
     8478416,
     8480995,
@@ -2903,7 +2911,7 @@
    "coach": "Andre Tourigny",
    "captain": 8479343,
    "detail": "news",
-   "linesAsOf": "DailyFaceoff Dec 4",
+   "linesAsOf": "DailyFaceoff Dec 5",
    "lines": [
     [
      8479343,
@@ -2916,14 +2924,14 @@
      8482699
     ],
     [
-     8480855,
+     8485594,
      8480849,
-     8477070
+     8484388
     ],
     [
-     8485594,
+     8480855,
      8478831,
-     8484388
+     8477070
     ]
    ],
    "pairs": [
@@ -3001,9 +3009,9 @@
      8483476
     ],
     [
-     8478498,
+     8481032,
      8484901,
-     8481032
+     8483395
     ],
     [
      8481133,
@@ -3030,6 +3038,7 @@
     8482447
    ],
    "out": [
+    8478498,
     8484798,
     8480078,
     8475848,
@@ -3076,7 +3085,7 @@
    "coach": "Ryan Craig",
    "captain": 8475913,
    "detail": "news",
-   "linesAsOf": "DailyFaceoff Dec 4",
+   "linesAsOf": "DailyFaceoff Dec 5",
    "lines": [
     [
      8477964,
@@ -3089,13 +3098,13 @@
      8478483
     ],
     [
-     8479353,
+     8478109,
      8476881,
-     8478109
+     8482125
     ],
     [
      8481534,
-     8475343,
+     8479353,
      8483553
     ]
    ],
@@ -3119,6 +3128,7 @@
    ],
    "out": [
     8475913,
+    8475343,
     8478396
    ],
    "players": {
@@ -3141,7 +3151,7 @@
    "coach": "Scott Arniel",
    "captain": 8476392,
    "detail": "news",
-   "linesAsOf": "DailyFaceoff Dec 3",
+   "linesAsOf": "DailyFaceoff Dec 5",
    "lines": [
     [
      8478398,
@@ -3161,7 +3171,7 @@
     [
      8481043,
      8484242,
-     8482459
+     8482765
     ]
    ],
    "pairs": [
@@ -3185,8 +3195,7 @@
    "out": [
     8476331,
     8476480,
-    8475760,
-    8482765
+    8475760
    ],
    "players": {
     "8477504": {

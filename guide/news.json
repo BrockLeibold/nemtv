@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T09:00:01-05:00",
+ "updated": "2026-12-06T17:00:01-05:00",
  "edition": "Pre-game",
  "teams": {
   "BOS": {
@@ -201,7 +201,7 @@
     }
    ],
    "injuries": [
-    "A.J. Greer (upper body, IR)"
+    "A.J. Greer (IR)"
    ]
   },
   "BUF": {
@@ -533,6 +533,7 @@
     }
    ],
    "injuries": [
+    "Ryan Greene (illness, out)",
     "Kevin Korchinski (undisclosed, out)",
     "Patrick Kane (foot, IR)",
     "Connor Bedard (IR)",
@@ -808,11 +809,11 @@
     }
    ],
    "injuries": [
+    "Mattias Janmark (undisclosed, IR)",
     "Zach Hyman (IR)",
     "Filip Hallander (knee, IR)",
     "Alec Regula (undisclosed, IR)",
-    "Frederik Andersen (knee, IR)",
-    "Mattias Janmark (undisclosed, IR)"
+    "Frederik Andersen (knee, IR)"
    ]
   },
   "FLA": {
@@ -943,8 +944,7 @@
     }
    ],
    "injuries": [
-    "Erik Gustafsson (upper body, IR)",
-    "Jakub Dvorak (IR)"
+    "Erik Gustafsson (upper body, IR)"
    ]
   },
   "MIN": {
@@ -1076,7 +1076,7 @@
     }
    ],
    "injuries": [
-    "Kaiden Guhle (day-to-day)",
+    "Kaiden Guhle (out)",
     "Zack Bolduc (day-to-day)",
     "Mike Matheson (lower body, IR)",
     "Chris Kreider (IR)"
@@ -1213,7 +1213,7 @@
     }
    ],
    "injuries": [
-    "Nino Niederreiter (day-to-day)"
+    "Nino Niederreiter (out)"
    ]
   },
   "NYI": {
@@ -1278,7 +1278,8 @@
     }
    ],
    "injuries": [
-    "Ryan Pulock (out)",
+    "Logan Stanley (day-to-day)",
+    "Ryan Pulock (shoulder, out)",
     "Anthony Duclair (lower body, IR)",
     "Kyle Palmieri (IR)",
     "Alexander Romanov (IR)"
@@ -1551,6 +1552,7 @@
     }
    ],
    "injuries": [
+    "Hendrix Lapierre (out)",
     "Elmer Soderblom (upper body, IR)",
     "Egor Chinakhov (IR)",
     "Nick Robertson (IR)",
@@ -1687,6 +1689,7 @@
     }
    ],
    "injuries": [
+    "Mason Marchment (out)",
     "Igor Chernyshov (upper body, IR)",
     "Quentin Musty (upper body, IR)",
     "Kyle Keyser (upper body, IR)"
@@ -1754,7 +1757,7 @@
     }
    ],
    "injuries": [
-    "Pavel Buchnevich (day-to-day)",
+    "Pavel Buchnevich (upper body, out)",
     "Torey Krug (ankle, IR)",
     "Dillon Dube (IR)",
     "Tyler Tucker (IR)"
@@ -1965,7 +1968,7 @@
     }
    ],
    "injuries": [
-    "Jake DeBrusk (lower body, out)",
+    "Jake DeBrusk (day-to-day)",
     "Zeev Buium (out)",
     "Filip Chytil (upper body, IR)",
     "Elias Pettersson (upper body, IR)",
@@ -2039,7 +2042,7 @@
    "injuries": [
     "Mark Stone (day-to-day)",
     "Nic Dowd (day-to-day)",
-    "Noah Hanifin (out)"
+    "Noah Hanifin (IR)"
    ]
   },
   "WPG": {

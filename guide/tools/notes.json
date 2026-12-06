@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T09:00:01-05:00",
+ "updated": "2026-12-06T17:00:01-05:00",
  "teams": {
   "BOS": {
    "name": "Boston Bruins",
@@ -7,7 +7,7 @@
    "coach": "Marco Sturm",
    "gm": "Don Sweeney",
    "captain": 8477956,
-   "linesAsOf": "DailyFaceoff Dec 5",
+   "linesAsOf": "DailyFaceoff Dec 6",
    "lines": [
     [
      8479999,
@@ -378,7 +378,7 @@
    "coach": "Jim Hiller",
    "gm": "John Chayka",
    "captain": 8479318,
-   "linesAsOf": "DailyFaceoff Dec 5",
+   "linesAsOf": "DailyFaceoff Dec 6",
    "lines": [
     [
      8477426,
@@ -1006,7 +1006,7 @@
    "coach": "Rod Brind'Amour",
    "captain": 8473533,
    "detail": "news",
-   "linesAsOf": "DailyFaceoff Dec 5",
+   "linesAsOf": "DailyFaceoff Dec 6",
    "lines": [
     [
      8477478,
@@ -1164,7 +1164,7 @@
    "coach": "Ryan Huska",
    "captain": 8474150,
    "detail": "news",
-   "linesAsOf": "DailyFaceoff Dec 5",
+   "linesAsOf": "DailyFaceoff Dec 6",
    "lines": [
     [
      8481068,
@@ -1189,11 +1189,11 @@
    ],
    "pairs": [
     [
-     8478136,
+     8477810,
      8480727
     ],
     [
-     8477810,
+     8478136,
      8483495
     ],
     [
@@ -1252,10 +1252,10 @@
    "coach": "Jeff Blashill",
    "captain": 8484144,
    "detail": "news",
-   "linesAsOf": "DailyFaceoff Dec 5",
+   "linesAsOf": "DailyFaceoff Dec 6",
    "lines": [
     [
-     8478233,
+     8485391,
      8484390,
      8477479
     ],
@@ -1266,13 +1266,13 @@
     ],
     [
      8478413,
-     8485391,
+     8482172,
      8476882
     ],
     [
      8482062,
      8476822,
-     8485554
+     8478233
     ]
    ],
    "pairs": [
@@ -1285,7 +1285,7 @@
      8483506
     ],
     [
-     8483466,
+     8482807,
      8484783
     ]
    ],
@@ -1294,6 +1294,8 @@
     8482123
    ],
    "out": [
+    8483450,
+    8483466,
     8474141,
     8484144,
     8481524
@@ -1328,7 +1330,7 @@
    "coach": "Jared Bednar",
    "captain": 8476455,
    "detail": "news",
-   "linesAsOf": "DailyFaceoff Dec 5",
+   "linesAsOf": "DailyFaceoff Dec 6",
    "lines": [
     [
      8477476,
@@ -1401,7 +1403,7 @@
    "coach": "Glen Gulutzan",
    "captain": 8473994,
    "detail": "news",
-   "linesAsOf": "DailyFaceoff Dec 5",
+   "linesAsOf": "DailyFaceoff Dec 6",
    "lines": [
     [
      8480027,
@@ -1576,7 +1578,7 @@
    "coach": "Mike Babcock",
    "captain": 8478402,
    "detail": "news",
-   "linesAsOf": "DailyFaceoff Dec 4",
+   "linesAsOf": "DailyFaceoff Dec 6",
    "lines": [
     [
      8481617,
@@ -1594,9 +1596,9 @@
      8478472
     ],
     [
-     8483455,
-     8486161,
-     8479365
+     8479365,
+     8482759,
+     8486161
     ]
    ],
    "pairs": [
@@ -1618,11 +1620,11 @@
     8477465
    ],
    "out": [
+    8477406,
     8475786,
     8480842,
     8480831,
-    8475883,
-    8477406
+    8475883
    ],
    "players": {
     "8476454": {
@@ -1766,7 +1768,7 @@
    "coach": "Peter Laviolette",
    "captain": 8474563,
    "detail": "news",
-   "linesAsOf": "DailyFaceoff Dec 5",
+   "linesAsOf": "DailyFaceoff Dec 6",
    "lines": [
     [
      8478550,
@@ -1808,8 +1810,7 @@
     8476341
    ],
    "out": [
-    8476979,
-    8484163
+    8476979
    ],
    "players": {
     "8477942": {
@@ -1849,7 +1850,7 @@
    "coach": "John Hynes",
    "captain": 8474716,
    "detail": "news",
-   "linesAsOf": "DailyFaceoff Dec 5",
+   "linesAsOf": "DailyFaceoff Dec 6",
    "lines": [
     [
      8478864,
@@ -2020,7 +2021,7 @@
    "coach": "Sheldon Keefe",
    "captain": 8480002,
    "detail": "news",
-   "linesAsOf": "DailyFaceoff Dec 5",
+   "linesAsOf": "DailyFaceoff Dec 6",
    "lines": [
     [
      8478414,
@@ -2195,8 +2196,8 @@
     ]
    ],
    "goalies": [
-    8473575,
-    8478009
+    8478009,
+    8473575
    ],
    "out": [
     8477506,
@@ -2242,7 +2243,7 @@
    "coach": "Mike Sullivan",
    "captain": 8476468,
    "detail": "news",
-   "linesAsOf": "DailyFaceoff Dec 5",
+   "linesAsOf": "DailyFaceoff Dec 6",
    "lines": [
     [
      8481789,
@@ -2250,12 +2251,12 @@
      8482109
     ],
     [
-     8480009,
+     8482157,
      8476459,
      8482877
     ],
     [
-     8482157,
+     8480009,
      8483690,
      8484136
     ],
@@ -2420,7 +2421,7 @@
    "coach": "Rick Tocchet",
    "captain": 8476461,
    "detail": "news",
-   "linesAsOf": "DailyFaceoff Dec 5",
+   "linesAsOf": "DailyFaceoff Dec 6",
    "lines": [
     [
      8482159,
@@ -2496,7 +2497,7 @@
    "coach": "Dan Muse",
    "captain": 8471675,
    "detail": "news",
-   "linesAsOf": "DailyFaceoff Dec 5",
+   "linesAsOf": "DailyFaceoff Dec 6",
    "lines": [
     [
      8476483,
@@ -2504,14 +2505,14 @@
      8475810
     ],
     [
-     8478438,
+     8483487,
      8485414,
      8471215
     ],
     [
-     8483487,
-     8482148,
-     8482758
+     8482758,
+     8478438,
+     8482993
     ],
     [
      8480980,
@@ -2525,7 +2526,7 @@
      8474578
     ],
     [
-     8481056,
+     8483398,
      8471724
     ],
     [
@@ -2538,6 +2539,7 @@
     8481668
    ],
    "out": [
+    8482148,
     8481725,
     8482475,
     8481582
@@ -2664,7 +2666,7 @@
    "coach": "Ryan Warsofsky",
    "captain": null,
    "detail": "news",
-   "linesAsOf": "DailyFaceoff Dec 4",
+   "linesAsOf": "DailyFaceoff Dec 6",
    "lines": [
     [
      8486103,
@@ -2677,14 +2679,14 @@
      8484911
     ],
     [
-     8478975,
+     8483481,
      8485402,
      8480748
     ],
     [
      8476624,
      8480848,
-     8483481
+     8478874
     ]
    ],
    "pairs": [
@@ -2706,6 +2708,7 @@
     8477968
    ],
    "out": [
+    8478975,
     8484994,
     8484200,
     8480356
@@ -2743,7 +2746,7 @@
    "coach": "Jim Montgomery",
    "captain": 8480023,
    "detail": "news",
-   "linesAsOf": "DailyFaceoff Dec 4",
+   "linesAsOf": "DailyFaceoff Dec 6",
    "lines": [
     [
      8482089,
@@ -2781,8 +2784,8 @@
     ]
    ],
    "goalies": [
-    8480981,
-    8476412
+    8476412,
+    8480981
    ],
    "out": [
     8477402,
@@ -2827,7 +2830,7 @@
    "coach": "Jon Cooper",
    "captain": 8475167,
    "detail": "news",
-   "linesAsOf": "DailyFaceoff Dec 5",
+   "linesAsOf": "DailyFaceoff Dec 6",
    "lines": [
     [
      8477404,
@@ -2840,14 +2843,14 @@
      8476826
     ],
     [
-     8479705,
-     8482518,
-     8477149
-    ],
-    [
      8482663,
      8483752,
      8481592
+    ],
+    [
+     8479705,
+     8482518,
+     8477149
     ]
    ],
    "pairs": [
@@ -2911,7 +2914,7 @@
    "coach": "Andre Tourigny",
    "captain": 8479343,
    "detail": "news",
-   "linesAsOf": "DailyFaceoff Dec 5",
+   "linesAsOf": "DailyFaceoff Dec 6",
    "lines": [
     [
      8479343,
@@ -2936,16 +2939,16 @@
    ],
    "pairs": [
     [
-     8484386,
-     8477346
+     8477346,
+     8481708
     ],
     [
-     8481708,
-     8479369
+     8480084,
+     8484386
     ],
     [
      8483436,
-     8480084
+     8479369
     ]
    ],
    "goalies": [
@@ -2996,7 +2999,7 @@
    "coach": "Manny Malhotra",
    "captain": null,
    "detail": "news",
-   "linesAsOf": "DailyFaceoff Dec 5",
+   "linesAsOf": "DailyFaceoff Dec 6",
    "lines": [
     [
      8482055,
@@ -3085,7 +3088,7 @@
    "coach": "Ryan Craig",
    "captain": 8475913,
    "detail": "news",
-   "linesAsOf": "DailyFaceoff Dec 5",
+   "linesAsOf": "DailyFaceoff Dec 6",
    "lines": [
     [
      8477964,
@@ -3151,7 +3154,7 @@
    "coach": "Scott Arniel",
    "captain": 8476392,
    "detail": "news",
-   "linesAsOf": "DailyFaceoff Dec 5",
+   "linesAsOf": "DailyFaceoff Dec 6",
    "lines": [
     [
      8478398,
@@ -3235,7 +3238,7 @@
    "coach": "Spencer Carbery",
    "captain": 8471214,
    "detail": "news",
-   "linesAsOf": "DailyFaceoff Dec 5",
+   "linesAsOf": "DailyFaceoff Dec 6",
    "lines": [
     [
      8481656,

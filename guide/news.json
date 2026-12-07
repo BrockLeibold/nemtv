@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T09:00:01-05:00",
+ "updated": "2026-12-07T17:00:02-05:00",
  "edition": "Pre-game",
  "teams": {
   "BOS": {
@@ -401,8 +401,7 @@
     }
    ],
    "injuries": [
-    "Mathieu Olivier (IR)",
-    "Conor Garland (dtd)"
+    "Mathieu Olivier (IR)"
    ]
   },
   "CGY": {
@@ -467,9 +466,10 @@
     }
    ],
    "injuries": [
-    "Brennan Othmann (day-to-day)",
+    "Brennan Othmann (IR)",
     "Jonathan Huberdeau (undisclosed, IR)",
-    "Kevin Bahl (IR)"
+    "Kevin Bahl (IR)",
+    "Brayden Pachal (dtd)"
    ]
   },
   "CHI": {
@@ -534,17 +534,31 @@
     }
    ],
    "injuries": [
-    "Ryan Greene (illness, out)",
-    "Kevin Korchinski (undisclosed, out)",
-    "Patrick Kane (foot, IR)",
-    "Connor Bedard (IR)",
-    "Bowen Byram (upper body, IR)"
+    "Ryan Greene (day-to-day)",
+    "Bowen Byram (upper body, IR)",
+    "Patrick Kane (lower body, IR)",
+    "Kevin Korchinski (upper body, out)",
+    "Connor Bedard (IR)"
    ]
   },
   "COL": {
    "headline": "The Avalanche shut out the Red Wings 4-0 on Saturday behind four points from Martin Necas and 27 saves from Mackenzie Blackwood.",
    "game": "Next: Tue Nov 10, 7:00 PM ET at Toronto, Scotiabank Arena (ALT, TSN4, TVAS). Starter not announced.",
    "items": [
+    {
+     "title": "Avalanche win 8th straight with shootout victory vs. Islanders",
+     "summary": "Cale Makar's shootout tally helped the Colorado Avalanche win their eight straight game with a 2-1 victory over the Islanders.",
+     "source": "ESPN",
+     "url": "https://www.espn.com/nhl/story/_/id/50716670/avalanche-win-8th-straight-shootout-victory-vs-islanders",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "Avalanche win their eighth in a row by beating the Islanders 2-1 in a shootout",
+     "summary": "— Nazem Kadri extended his goal-scoring streak, Ilya Nabokov made 27 saves in regulation and overtime to win his NHL debut, and the Colorado Avalanche extended their unbeaten streak to eight games by defeating the New York Islanders 2-1 in a shootout...",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/recap?gameId=401892877",
+     "date": "2026-12-07"
+    },
     {
      "title": "Colorado visits New York after shootout victory",
      "summary": "Colorado Avalanche (19-7-3, in the Central Division) vs. New York Islanders (14-10-5, in the Metropolitan Division)",
@@ -586,29 +600,14 @@
      "source": "ESPN",
      "url": "http://www.espn.com/nhl/recap?gameId=401892835",
      "date": "2026-12-02"
-    },
-    {
-     "title": "Most consecutive games played in MLB, NFL, NBA, NHL",
-     "summary": "Brent Burns has 1,000+ consecutive games played. Find out who else has played the most games in a row across other major leagues.",
-     "source": "ESPN",
-     "url": "https://www.espn.com/mlb/story/_/id/47539505/most-consecutive-games-played-mlb-nfl-nba-nhl",
-     "date": "2026-12-02"
-    },
-    {
-     "title": "Bruins take on the Avalanche following overtime victory",
-     "summary": "Colorado Avalanche (16-7-3, in the Central Division) vs. Boston Bruins (16-9-1, in the Atlantic Division)",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/preview?gameId=401892835",
-     "date": "2026-11-30"
     }
    ],
    "injuries": [
-    "Fedor Svechkov (day-to-day)",
+    "Fedor Svechkov (lower body, out)",
     "Mackenzie Blackwood (ankle, out)",
     "Zachary L'Heureux (upper body, IR)",
     "Nathan MacKinnon (lower body, IR)",
-    "Josh Manson (IR)",
-    "Gavin Brindley (dtd)"
+    "Josh Manson (IR)"
    ]
   },
   "DAL": {
@@ -674,15 +673,22 @@
    ],
    "injuries": [
     "Radek Faksa (lower body, IR)",
-    "Kyle Capobianco (leg, IR)",
+    "Matt Duchene (abdomen, IR)",
     "Lian Bichsel (lower body, IR)",
-    "Matt Duchene (IR)"
+    "Kyle Capobianco (leg, IR)"
    ]
   },
   "DET": {
    "headline": "The Red Wings were shut out 4-0 in Colorado for their third straight loss.",
    "game": "Next: Tue Nov 10, 8:00 PM ET at STL, Enterprise Center (TNT, HBO Max, SN+). Starter not announced.",
    "items": [
+    {
+     "title": "Simon Edvinsson says dispute with Red Wings was personal",
+     "summary": "Red Wings defenseman Simon Edvinsson said a personal issue with management led to his requesting a trade. Detroit matched a Seattle offer sheet to retain him.",
+     "source": "ESPN",
+     "url": "https://www.espn.com/nhl/story/_/id/50715118/simon-edvinsson-says-dispute-red-wings-was-personal",
+     "date": "2026-12-07"
+    },
     {
      "title": "Morgan Geekie scores 2 as the Bruins beat the Red Wings 6-3",
      "summary": "— Morgan Geekie scored twice and added an assist as the Boston Bruins beat the Detroit Red Wings 6-3 on Saturday.",
@@ -731,21 +737,14 @@
      "source": "ESPN",
      "url": "https://www.espn.com/nhl/story/_/id/50656194/kraken-sign-edvinsson-red-wings-match",
      "date": "2026-12-01"
-    },
-    {
-     "title": "Red Wings take on the Flames in a non-conference matchup",
-     "summary": "Calgary Flames (11-15-2, in the Pacific Division) vs. Detroit Red Wings (10-13-3, in the Atlantic Division)",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/preview?gameId=401892831",
-     "date": "2026-11-30"
     }
    ],
    "injuries": [
-    "Michael Rasmussen (day-to-day)",
-    "William Wallinder (day-to-day)",
+    "Michael Rasmussen (lower body, out)",
     "Mason Appleton (undisclosed, IR)",
     "Sam Montembeault (lower body, IR)",
-    "Simon Edvinsson (out)"
+    "Simon Edvinsson (out)",
+    "William Wallinder (dtd)"
    ]
   },
   "EDM": {
@@ -764,6 +763,13 @@
      "summary": "— Leon Draisaitl snapped in his NHL-leading 28th goal and had two assists to help the Edmonton Oilers beat the Chicago Blackhawks 4-2 on Sunday night for their fourth straight victory.",
      "source": "ESPN",
      "url": "http://www.espn.com/nhl/recap?gameId=401892874",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "The Connor McDavid Scoring Tracker: Can the Oilers' superstar break 200 points?",
+     "summary": "Follow along game by game as No. 97 looks to break a benchmark that only No. 99 has done in NHL history.",
+     "source": "ESPN",
+     "url": "https://www.espn.com/nhl/story/_/id/50502384/nhl-2026-27-connor-mcdavid-scoring-200-points-stats-record-wayne-gretzky",
      "date": "2026-12-07"
     },
     {
@@ -800,13 +806,6 @@
      "source": "ESPN",
      "url": "http://www.espn.com/nhl/preview?gameId=401892836",
      "date": "2026-11-30"
-    },
-    {
-     "title": "Leon Draisaitl scores overtime goal to lift Edmonton Oilers to 3-2 win over Seattle Kraken",
-     "summary": "— Leon Draisaitl scored about eight seconds into overtime and the Edmonton Oilers overcame a two-goal, third-period deficit to beat the Seattle Kraken 3-2 on Saturday night and snap...",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/recap?gameId=401892822",
-     "date": "2026-11-29"
     }
    ],
    "injuries": [
@@ -1077,9 +1076,9 @@
     }
    ],
    "injuries": [
-    "Ivan Demidov (undisclosed, out)",
+    "Ivan Demidov (day-to-day)",
+    "Kaiden Guhle (day-to-day)",
     "Zack Bolduc (out)",
-    "Kaiden Guhle (out)",
     "Mike Matheson (lower body, IR)",
     "Chris Kreider (IR)"
    ]
@@ -1146,7 +1145,7 @@
     }
    ],
    "injuries": [
-    "Brett Pesce (day-to-day)",
+    "Brett Pesce (throat, out)",
     "Amadeus Lombardi (out)",
     "Jesper Bratt (face, IR)",
     "Johnathan Kovacevic (ankle, IR)",
@@ -1215,13 +1214,27 @@
     }
    ],
    "injuries": [
-    "Nino Niederreiter (out)"
+    "Nino Niederreiter (day-to-day)"
    ]
   },
   "NYI": {
    "headline": "The Islanders blew a two-goal third-period lead and lost 5-4 in overtime to New Jersey on Saturday.",
    "game": "Next: Mon Nov 9, 10:00 PM ET at San Jose Sharks, SAP Center at San Jose (MSGSN, NBCSCA, TVAS). Starter not announced.",
    "items": [
+    {
+     "title": "Avalanche win 8th straight with shootout victory vs. Islanders",
+     "summary": "Cale Makar's shootout tally helped the Colorado Avalanche win their eight straight game with a 2-1 victory over the Islanders.",
+     "source": "ESPN",
+     "url": "https://www.espn.com/nhl/story/_/id/50716670/avalanche-win-8th-straight-shootout-victory-vs-islanders",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "Avalanche win their eighth in a row by beating the Islanders 2-1 in a shootout",
+     "summary": "— Nazem Kadri extended his goal-scoring streak, Ilya Nabokov made 27 saves in regulation and overtime to win his NHL debut, and the Colorado Avalanche extended their unbeaten streak to eight games by defeating the New York Islanders 2-1 in a shootout...",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/recap?gameId=401892877",
+     "date": "2026-12-07"
+    },
     {
      "title": "Colorado visits New York after shootout victory",
      "summary": "Colorado Avalanche (19-7-3, in the Central Division) vs. New York Islanders (14-10-5, in the Metropolitan Division)",
@@ -1263,24 +1276,10 @@
      "source": "ESPN",
      "url": "http://www.espn.com/nhl/preview?gameId=401892847",
      "date": "2026-12-02"
-    },
-    {
-     "title": "Brady Tkachuk scores twice as the Panthers chase Ilya Sorokin and beat the Islanders 6-3",
-     "summary": "— Brady Tkachuk scored two goals, Sam Reinhart had three assists and the Florida Panthers chased Ilya Sorokin on the way to defeating the New York...",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/recap?gameId=401892833",
-     "date": "2026-12-02"
-    },
-    {
-     "title": "Florida visits New York in Eastern Conference play",
-     "summary": "Florida Panthers (15-9-3, in the Atlantic Division) vs. New York Islanders (13-8-5, in the Metropolitan Division)",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/preview?gameId=401892833",
-     "date": "2026-11-30"
     }
    ],
    "injuries": [
-    "Logan Stanley (day-to-day)",
+    "Logan Stanley (out)",
     "Ryan Pulock (shoulder, out)",
     "Anthony Duclair (lower body, IR)",
     "Kyle Palmieri (IR)",
@@ -1349,14 +1348,14 @@
     }
    ],
    "injuries": [
-    "Adam Fox (day-to-day)",
     "Pavel Dorofeyev (lower body, IR)",
     "Gabe Perreault (lower body, IR)",
     "Oliver Bjorkstrand (upper body, IR)",
     "Alberts Smits (upper body, IR)",
     "Joe Veleno (lower body, IR)",
     "Igor Shesterkin (IR)",
-    "Aidan Thompson (IR)"
+    "Aidan Thompson (IR)",
+    "Adam Sykora (IR)"
    ]
   },
   "OTT": {
@@ -1375,6 +1374,13 @@
      "summary": "— Dylan Cozens and Stephen Halliday scored 39 seconds apart in the third period and the Ottawa Senators rallied to beat the Montreal Canadiens 2-1 on Sunday night.",
      "source": "ESPN",
      "url": "http://www.espn.com/nhl/recap?gameId=401892873",
+     "date": "2026-12-07"
+    },
+    {
+     "title": "Suspensions, arrests and bans: Sports betting scandals since the repeal of PASPA",
+     "summary": "Tracking the latest and noteworthy scandals since the Supreme Court struck down the ban on sports betting.",
+     "source": "ESPN",
+     "url": "https://www.espn.com/espn/betting/story/_/id/39908218/a-line-sports-gambling-scandals-2018",
      "date": "2026-12-07"
     },
     {
@@ -1411,13 +1417,6 @@
      "source": "ESPN",
      "url": "http://www.espn.com/nhl/preview?gameId=401892844",
      "date": "2026-12-02"
-    },
-    {
-     "title": "Matinpalo scores to lift Senators past Predators 3-2",
-     "summary": "— Nikolas Matinpalo scored on a tip-in with 1:23 remaining and the Ottawa Senators overcame a two-goal deficit to beat the Nashville Predators 3-2 on Monday.",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/recap?gameId=401892825",
-     "date": "2026-11-30"
     }
    ],
    "injuries": [
@@ -1487,8 +1486,8 @@
     }
    ],
    "injuries": [
+    "Dan Vladar (lower body, IR)",
     "Noel Acciari (day-to-day)",
-    "Dan Vladar (undisclosed, IR)",
     "Nikita Grebenkin (back, IR)"
    ]
   },
@@ -1554,7 +1553,7 @@
     }
    ],
    "injuries": [
-    "Hendrix Lapierre (out)",
+    "Hendrix Lapierre (day-to-day)",
     "Elmer Soderblom (upper body, IR)",
     "Egor Chinakhov (IR)",
     "Nick Robertson (IR)",
@@ -1691,7 +1690,7 @@
     }
    ],
    "injuries": [
-    "Mason Marchment (out)",
+    "Mason Marchment (day-to-day)",
     "Igor Chernyshov (upper body, IR)",
     "Quentin Musty (upper body, IR)",
     "Kyle Keyser (upper body, IR)"
@@ -1759,10 +1758,10 @@
     }
    ],
    "injuries": [
-    "Pavel Buchnevich (upper body, out)",
-    "Torey Krug (ankle, IR)",
-    "Dillon Dube (IR)",
-    "Tyler Tucker (IR)"
+    "Tyler Tucker (knee, IR)",
+    "Dillon Dube (neck, IR)",
+    "Pavel Buchnevich (day-to-day)",
+    "Torey Krug (ankle, IR)"
    ]
   },
   "TBL": {
@@ -1827,14 +1826,14 @@
     }
    ],
    "injuries": [
-    "Nikita Kucherov (day-to-day)",
-    "Anthony Cirelli (day-to-day)",
-    "Sam O'Reilly (day-to-day)",
-    "Emil Lilleberg (out)",
-    "Victor Hedman (undisclosed, IR)",
+    "Anthony Cirelli (out)",
+    "Sam O'Reilly (out)",
+    "Nikita Kucherov (upper body, out)",
+    "Emil Lilleberg (IR)",
     "Brandon Hagel (lower body, IR)",
     "Erik Cernak (IR)",
-    "Pontus Holmberg (IR)"
+    "Pontus Holmberg (IR)",
+    "Conor Geekie (shoulder, IR)"
    ]
   },
   "UTA": {
@@ -1970,11 +1969,11 @@
     }
    ],
    "injuries": [
-    "Jake DeBrusk (day-to-day)",
-    "Zeev Buium (out)",
-    "Filip Chytil (upper body, IR)",
     "Elias Pettersson (upper body, IR)",
+    "Jake DeBrusk (upper body, out)",
     "Brendan Gallagher (lower body, IR)",
+    "Zeev Buium (lower body, IR)",
+    "Filip Chytil (upper body, IR)",
     "Guillaume Brisebois (IR)",
     "Mackenzie MacEachern (IR)",
     "Thatcher Demko (hip, IR)"
@@ -2119,6 +2118,13 @@
    "game": "Next: Tue Nov 10, 7:00 PM ET at Ottawa Senators, Canadian Tire Centre (MNMT, RDS2, TSN5). Starter not announced.",
    "items": [
     {
+     "title": "Suspensions, arrests and bans: Sports betting scandals since the repeal of PASPA",
+     "summary": "Tracking the latest and noteworthy scandals since the Supreme Court struck down the ban on sports betting.",
+     "source": "ESPN",
+     "url": "https://www.espn.com/espn/betting/story/_/id/39908218/a-line-sports-gambling-scandals-2018",
+     "date": "2026-12-07"
+    },
+    {
      "title": "Capitals visit the Canucks after Jenner's 2-goal game",
      "summary": "Washington Capitals (14-13, in the Metropolitan Division) vs. Vancouver Canucks (6-24-2, in the Pacific Division)",
      "source": "ESPN",
@@ -2166,19 +2172,12 @@
      "source": "ESPN",
      "url": "http://www.espn.com/nhl/recap?gameId=401892834",
      "date": "2026-12-02"
-    },
-    {
-     "title": "Board of governors chairman Leonsis: NHL in better position than MLB right now",
-     "summary": "Coming off back-to-back record years, the NHL is better positioned for the future than Major League Baseball, according to new board of governors chairman Ted Leonsis.",
-     "source": "ESPN",
-     "url": "https://www.espn.com/nhl/story/_/id/50655835/bog-chair-leonsis-nhl-better-position-mlb-right-now",
-     "date": "2026-12-01"
     }
    ],
    "injuries": [
-    "Rasmus Sandin (knee, IR)",
     "Jakob Chychrun (upper body, IR)",
-    "Jordan Kyrou (upper body, IR)"
+    "Jordan Kyrou (upper body, IR)",
+    "Rasmus Sandin (IR)"
    ]
   }
  }

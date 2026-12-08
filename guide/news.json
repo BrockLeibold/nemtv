@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T17:00:02-05:00",
+ "updated": "2026-12-08T09:00:02-05:00",
  "edition": "Pre-game",
  "teams": {
   "BOS": {
@@ -72,6 +72,13 @@
    "game": "Next: Sun Nov 8, 7:00 PM ET vs NJD, Scotiabank Arena (MSGSN, NHLN, TSN4). Anthony Stolarz expected to start.",
    "items": [
     {
+     "title": "Dallas takes on Toronto following Rantanen's 2-goal showing",
+     "summary": "Toronto Maple Leafs (11-15-5, in the Atlantic Division) vs. Dallas Stars (18-9-2, in the Central Division)",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/preview?gameId=401892892",
+     "date": "2026-12-08"
+    },
+    {
      "title": "Toronto Maple Leafs rookie Gavin McKenna misses 1st game with upper-body injury",
      "summary": "Toronto Maple Leafs rookie forward Gavin McKenna, 18, this year's No. 1 pick, missed a game for the first time this season Saturday night, as his club dropped a 4-3 decision to the Carolina Hurricanes at Lenovo Center.",
      "source": "ESPN",
@@ -119,13 +126,6 @@
      "source": "ESPN",
      "url": "http://www.espn.com/nhl/recap?gameId=401892828",
      "date": "2026-12-01"
-    },
-    {
-     "title": "Maple Leafs look to stop home losing streak in matchup with the Flyers",
-     "summary": "Philadelphia Flyers (10-13-6, in the Metropolitan Division) vs. Toronto Maple Leafs (10-14-4, in the Atlantic Division)",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/preview?gameId=401892828",
-     "date": "2026-11-29"
     }
    ],
    "injuries": [
@@ -278,6 +278,13 @@
    "game": "Next: Thu Nov 12, 12:00 PM ET at SEA, Veikkaus Arena, Helsinki (NHLN, Prime Video, SN+, TVAS). Starter not announced.",
    "items": [
     {
+     "title": "Hurricanes in action against the Rangers following overtime victory",
+     "summary": "New York Rangers (15-13-2, in the Metropolitan Division) vs. Carolina Hurricanes (22-4-3, in the Metropolitan Division)",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/preview?gameId=401892885",
+     "date": "2026-12-08"
+    },
+    {
      "title": "Toronto Maple Leafs rookie Gavin McKenna misses 1st game with upper-body injury",
      "summary": "Toronto Maple Leafs rookie forward Gavin McKenna, 18, this year's No. 1 pick, missed a game for the first time this season Saturday night, as his club dropped a 4-3 decision to the Carolina Hurricanes at Lenovo Center.",
      "source": "ESPN",
@@ -325,13 +332,6 @@
      "source": "ESPN",
      "url": "http://www.espn.com/nhl/preview?gameId=401892826",
      "date": "2026-11-29"
-    },
-    {
-     "title": "Aho's early goal sparks Hurricanes past Senators 3-2",
-     "summary": "— Sebastian Aho opened the scoring with a goal on the first shift and the Carolina Hurricanes held on to beat the Ottawa Senators 3-2 to win their fourth game in a row on Saturday night.",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/recap?gameId=401892816",
-     "date": "2026-11-29"
     }
    ],
    "injuries": [
@@ -343,6 +343,13 @@
    "headline": "The Blue Jackets lost 5-2 in Buffalo and lost Sean Monahan and Dmitri Voronkov to injuries.",
    "game": "Next: Tue Nov 10, 7:30 PM ET vs FLA, Nationwide Arena (Disney+, ESPN+, HULU, SN). Starter not announced.",
    "items": [
+    {
+     "title": "Kent Johnson scores in shootout, Jet Greaves makes 35 saves as Blue Jackets top Lightning 3-2",
+     "summary": "— Kent Johnson scored the only goal in a shootout, Jet Greaves stopped 35 shots and the Columbus Blue Jackets won their fourth consecutive game, 3-2 over the Tampa Bay Lightning on Monday night.",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/recap?gameId=401892878",
+     "date": "2026-12-08"
+    },
     {
      "title": "Blue Jackets take win streak into matchup with the Lightning",
      "summary": "Columbus Blue Jackets (12-14-1, in the Metropolitan Division) vs. Tampa Bay Lightning (17-9-2, in the Atlantic Division)",
@@ -391,13 +398,6 @@
      "source": "ESPN",
      "url": "https://www.espn.com/nhl/story/_/id/50648806/man-charged-death-gaudreau-brothers-pleads-guilty",
      "date": "2026-12-01"
-    },
-    {
-     "title": "Blue Jackets coach Rick Bowness away from team again after health setback",
-     "summary": "Blue Jackets coach Rick Bowness is expected to be away from the team for a couple games after a setback in his recovery from a recent ailment.",
-     "source": "ESPN",
-     "url": "https://www.espn.com/nhl/story/_/id/50639950/rick-bowness-steps-away-blue-jackets-again-health-setback",
-     "date": "2026-11-30"
     }
    ],
    "injuries": [
@@ -546,6 +546,20 @@
    "game": "Next: Tue Nov 10, 7:00 PM ET at Toronto, Scotiabank Arena (ALT, TSN4, TVAS). Starter not announced.",
    "items": [
     {
+     "title": "Blues host the Avalanche after overtime victory",
+     "summary": "Colorado Avalanche (20-7-3, in the Central Division) vs. St. Louis Blues (16-11-3, in the Central Division)",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/preview?gameId=401892886",
+     "date": "2026-12-08"
+    },
+    {
+     "title": "Most consecutive games played in MLB, NFL, NBA, NHL",
+     "summary": "Brent Burns has 1,000+ consecutive games played. Find out who else has played the most games in a row across other major leagues.",
+     "source": "ESPN",
+     "url": "https://www.espn.com/mlb/story/_/id/47539505/most-consecutive-games-played-mlb-nfl-nba-nhl",
+     "date": "2026-12-08"
+    },
+    {
      "title": "Avalanche win 8th straight with shootout victory vs. Islanders",
      "summary": "Cale Makar's shootout tally helped the Colorado Avalanche win their eight straight game with a 2-1 victory over the Islanders.",
      "source": "ESPN",
@@ -586,20 +600,6 @@
      "source": "ESPN",
      "url": "http://www.espn.com/nhl/recap?gameId=401892845",
      "date": "2026-12-04"
-    },
-    {
-     "title": "Avalanche visit the Red Wings after Makar's 2-goal game",
-     "summary": "Colorado Avalanche (17-7-3, in the Central Division) vs. Detroit Red Wings (10-14-3, in the Atlantic Division)",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/preview?gameId=401892845",
-     "date": "2026-12-02"
-    },
-    {
-     "title": "Avalanche surge past Bruins 6-3, stretching a season-best 5-game win streak",
-     "summary": "— Cale Makar had two goals, including a late empty-netter, Gabriel Landeskog had a goal and two assists, and the Colorado Avalanche extended their season-best win streak to five games with a 6-3 victory over the Boston Bruins on Tuesday night.",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/recap?gameId=401892835",
-     "date": "2026-12-02"
     }
    ],
    "injuries": [
@@ -614,6 +614,13 @@
    "headline": "The Stars beat San Jose 4-3 behind three power-play goals and have four days off before hosting Winnipeg.",
    "game": "Next: Thu Nov 12, 8:00 PM ET vs WPG, American Airlines Center (KDFI, Prime Video, TSN3). Starter not announced.",
    "items": [
+    {
+     "title": "Dallas takes on Toronto following Rantanen's 2-goal showing",
+     "summary": "Toronto Maple Leafs (11-15-5, in the Atlantic Division) vs. Dallas Stars (18-9-2, in the Central Division)",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/preview?gameId=401892892",
+     "date": "2026-12-08"
+    },
     {
      "title": "Rantanen has 2 goals and an assist in the Stars' 5-2 win over the Canucks",
      "summary": "— Mikko Rantanen had two goals and an assist to help the Dallas Stars beat the Vancouver Canucks 5-2 on Saturday night for their third victory in four games.",
@@ -662,13 +669,6 @@
      "source": "ESPN",
      "url": "http://www.espn.com/nhl/recap?gameId=401892819",
      "date": "2026-11-29"
-    },
-    {
-     "title": "Mammoth take on the Stars after Lee's 2-goal game",
-     "summary": "Utah Mammoth (14-10-3, in the Central Division) vs. Dallas Stars (15-8-2, in the Central Division)",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/preview?gameId=401892819",
-     "date": "2026-11-28"
     }
    ],
    "injuries": [
@@ -682,6 +682,13 @@
    "headline": "The Red Wings were shut out 4-0 in Colorado for their third straight loss.",
    "game": "Next: Tue Nov 10, 8:00 PM ET at STL, Enterprise Center (TNT, HBO Max, SN+). Starter not announced.",
    "items": [
+    {
+     "title": "New Jersey takes on Detroit following Hischier's 2-goal game",
+     "summary": "Detroit Red Wings (10-16-3, in the Atlantic Division) vs. New Jersey Devils (23-8, in the Metropolitan Division)",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/preview?gameId=401892891",
+     "date": "2026-12-08"
+    },
     {
      "title": "Simon Edvinsson says dispute with Red Wings was personal",
      "summary": "Red Wings defenseman Simon Edvinsson said a personal issue with management led to his requesting a trade. Detroit matched a Seattle offer sheet to retain him.",
@@ -730,13 +737,6 @@
      "source": "ESPN",
      "url": "https://www.espn.com/nhl/story/_/id/50662842/nhl-2026-27-simon-edvinsson-offer-sheet-red-wings-kraken-trade-draft-picks",
      "date": "2026-12-02"
-    },
-    {
-     "title": "Kraken sign Simon Edvinsson to offer sheet; Red Wings can match",
-     "summary": "With a deadline looming, the Kraken signed restricted free agent defenseman Simon Edvinsson to a 2-year, $19 million offer sheet, which the Red Wings can match.",
-     "source": "ESPN",
-     "url": "https://www.espn.com/nhl/story/_/id/50656194/kraken-sign-edvinsson-red-wings-match",
-     "date": "2026-12-01"
     }
    ],
    "injuries": [
@@ -1088,6 +1088,27 @@
    "game": "Next: Sun Nov 08, 7:00 PM ET at Toronto, Scotiabank Arena (MSGSN, NHLN, TSN4). Expected starter: Connor Hellebuyck (not confirmed).",
    "items": [
     {
+     "title": "New Jersey takes on Detroit following Hischier's 2-goal game",
+     "summary": "Detroit Red Wings (10-16-3, in the Atlantic Division) vs. New Jersey Devils (23-8, in the Metropolitan Division)",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/preview?gameId=401892891",
+     "date": "2026-12-08"
+    },
+    {
+     "title": "Devils win eighth straight, tie franchise record with 9 goals in rout of Rangers",
+     "summary": "Luke Evangelista had a goal and five assists, becoming the first NHL player this season with a six-point game, and the New Jersey Devils matched a single-game club record for goals in a 9-2 rout of the New York Rangers on Monday at Madison Square Garden.",
+     "source": "ESPN",
+     "url": "https://www.espn.com/nhl/story/_/id/50719997/devils-tie-franchise-record-goals-9-2-rout-rangers",
+     "date": "2026-12-08"
+    },
+    {
+     "title": "Nico Hischier has career-best 5 points as Devils rout Rangers 9-2 for 8th straight win",
+     "summary": "— Nico Hischier scored twice and set a career high with five points, Luke Evangelista had a goal and five assists, and the New Jersey Devils routed the New York Rangers 9-2 on Monday night for their eighth straight victory.",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/recap?gameId=401892879",
+     "date": "2026-12-08"
+    },
+    {
      "title": "Devils take win streak into matchup against the Rangers",
      "summary": "New Jersey Devils (22-8, in the Metropolitan Division) vs. New York Rangers (15-12-2, in the Metropolitan Division)",
      "source": "ESPN",
@@ -1121,30 +1142,10 @@
      "source": "ESPN",
      "url": "http://www.espn.com/nhl/preview?gameId=401892844",
      "date": "2026-12-02"
-    },
-    {
-     "title": "Hellebuyck stops 20 as surging Devils defeat Sharks 5-2",
-     "summary": "— Cody Glass, Connor Brown and Timo Meier scored first-period goals and Connor Hellebuyck made 20 saves as the New Jersey Devils won their fifth straight on Tuesday night, 5-2 over the San Jose Sharks.",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/recap?gameId=401892832",
-     "date": "2026-12-02"
-    },
-    {
-     "title": "Devils bring winning streak into home matchup against the Sharks",
-     "summary": "San Jose Sharks (12-15-2, in the Pacific Division) vs. New Jersey Devils (19-8, in the Metropolitan Division)",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/preview?gameId=401892832",
-     "date": "2026-11-30"
-    },
-    {
-     "title": "Connor Hellebuyck finally faces Jets for first time, backstops Devils' 2-1 win",
-     "summary": "After not receiving the start for New Jersey in Winnipeg earlier in the season, Connor Hellebuyck finally faced the Jets for the first time since forcing his way out via a trade demand, stopping 30 shots in a 2-1 Devils' win at Prudential Center Saturday.",
-     "source": "ESPN",
-     "url": "https://www.espn.com/nhl/story/_/id/50628980/hellebuyck-faces-jets-first-backstops-devils-win",
-     "date": "2026-11-29"
     }
    ],
    "injuries": [
+    "Cody Glass (out)",
     "Brett Pesce (throat, out)",
     "Amadeus Lombardi (out)",
     "Jesper Bratt (face, IR)",
@@ -1291,6 +1292,27 @@
    "game": "Next: Mon Nov 09, 8:00 PM ET at Edmonton Oilers, Rogers Place (MSG, SN+, TVAS). Starter not announced.",
    "items": [
     {
+     "title": "Hurricanes in action against the Rangers following overtime victory",
+     "summary": "New York Rangers (15-13-2, in the Metropolitan Division) vs. Carolina Hurricanes (22-4-3, in the Metropolitan Division)",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/preview?gameId=401892885",
+     "date": "2026-12-08"
+    },
+    {
+     "title": "Devils win eighth straight, tie franchise record with 9 goals in rout of Rangers",
+     "summary": "Luke Evangelista had a goal and five assists, becoming the first NHL player this season with a six-point game, and the New Jersey Devils matched a single-game club record for goals in a 9-2 rout of the New York Rangers on Monday at Madison Square Garden.",
+     "source": "ESPN",
+     "url": "https://www.espn.com/nhl/story/_/id/50719997/devils-tie-franchise-record-goals-9-2-rout-rangers",
+     "date": "2026-12-08"
+    },
+    {
+     "title": "Nico Hischier has career-best 5 points as Devils rout Rangers 9-2 for 8th straight win",
+     "summary": "— Nico Hischier scored twice and set a career high with five points, Luke Evangelista had a goal and five assists, and the New Jersey Devils routed the New York Rangers 9-2 on Monday night for their eighth straight victory.",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/recap?gameId=401892879",
+     "date": "2026-12-08"
+    },
+    {
      "title": "Devils take win streak into matchup against the Rangers",
      "summary": "New Jersey Devils (22-8, in the Metropolitan Division) vs. New York Rangers (15-12-2, in the Metropolitan Division)",
      "source": "ESPN",
@@ -1324,38 +1346,17 @@
      "source": "ESPN",
      "url": "https://www.espn.com/nhl/story/_/id/50680852/rangers-explode-first-10-goal-game-98-rout-sharks",
      "date": "2026-12-04"
-    },
-    {
-     "title": "J.T. Miller and Alexis Lafrenière have 5 points apiece as the Rangers rout the Sharks 10-3",
-     "summary": "— J.T. Miller and Alexis Lafrenière matched their career highs with five points apiece, Mika Zibanejad had three to tie Mark Messier for fifth on the franchise's career scoring list and...",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/recap?gameId=401892846",
-     "date": "2026-12-04"
-    },
-    {
-     "title": "Sharks visit the Rangers, look to stop road losing streak",
-     "summary": "San Jose Sharks (12-16-2, in the Pacific Division) vs. New York Rangers (14-12-1, in the Metropolitan Division)",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/preview?gameId=401892846",
-     "date": "2026-12-02"
-    },
-    {
-     "title": "Without Logan Stankoven, the NHL-leading Hurricanes roll over the Rangers 5-0",
-     "summary": "— Stepping into Logan Stankoven's spot on the second line and getting a bigger role in his absence, Mark Jankowski set up a goal and scored another to help the defending Stanley Cup...",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/recap?gameId=401892826",
-     "date": "2026-12-01"
     }
    ],
    "injuries": [
+    "Eeli Tolvanen (out)",
     "Pavel Dorofeyev (lower body, IR)",
     "Gabe Perreault (lower body, IR)",
     "Oliver Bjorkstrand (upper body, IR)",
     "Alberts Smits (upper body, IR)",
     "Joe Veleno (lower body, IR)",
     "Igor Shesterkin (IR)",
-    "Aidan Thompson (IR)",
-    "Adam Sykora (IR)"
+    "Aidan Thompson (IR)"
    ]
   },
   "OTT": {
@@ -1420,7 +1421,7 @@
     }
    ],
    "injuries": [
-    "Warren Foegele (out)",
+    "Warren Foegele (IR)",
     "William Eklund (ankle, IR)"
    ]
   },
@@ -1701,6 +1702,13 @@
    "game": "Next: Tue Nov 10, 8:00 PM ET vs Detroit Red Wings, Enterprise Center (HBO MAX, SN+, TNT). Starter not announced.",
    "items": [
     {
+     "title": "Blues host the Avalanche after overtime victory",
+     "summary": "Colorado Avalanche (20-7-3, in the Central Division) vs. St. Louis Blues (16-11-3, in the Central Division)",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/preview?gameId=401892886",
+     "date": "2026-12-08"
+    },
+    {
      "title": "Justin Barron scores in overtime to lift the Blues past the Predators, 5-4",
      "summary": "— Justin Barron scored at 1:46 of overtime and the St. Louis Blues outlasted the Nashville Predators 5-4 on Sunday night after losing a late lead.",
      "source": "ESPN",
@@ -1748,13 +1756,6 @@
      "source": "ESPN",
      "url": "http://www.espn.com/nhl/recap?gameId=401892817",
      "date": "2026-11-29"
-    },
-    {
-     "title": "St. Louis plays Washington after Holloway's 2-goal game",
-     "summary": "Washington Capitals (11-12, in the Metropolitan Division) vs. St. Louis Blues (14-9-3, in the Central Division)",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/preview?gameId=401892817",
-     "date": "2026-11-28"
     }
    ],
    "injuries": [
@@ -1768,6 +1769,13 @@
    "headline": "The Lightning beat Minnesota 4-3 in overtime on Saturday and play at Winnipeg on Sunday on the back end of a back-to-back.",
    "game": "Next: Sun Nov 08, 6:00 PM ET at WPG, Canada Life Centre (TSN3, The Spot). Andrei Vasilevskiy projected to start.",
    "items": [
+    {
+     "title": "Kent Johnson scores in shootout, Jet Greaves makes 35 saves as Blue Jackets top Lightning 3-2",
+     "summary": "— Kent Johnson scored the only goal in a shootout, Jet Greaves stopped 35 shots and the Columbus Blue Jackets won their fourth consecutive game, 3-2 over the Tampa Bay Lightning on Monday night.",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/recap?gameId=401892878",
+     "date": "2026-12-08"
+    },
     {
      "title": "Blue Jackets take win streak into matchup with the Lightning",
      "summary": "Columbus Blue Jackets (12-14-1, in the Metropolitan Division) vs. Tampa Bay Lightning (17-9-2, in the Atlantic Division)",
@@ -1816,13 +1824,6 @@
      "source": "ESPN",
      "url": "http://www.espn.com/nhl/preview?gameId=401892811",
      "date": "2026-11-28"
-    },
-    {
-     "title": "Senators top Lightning 6-2 in historic win for Linus Ullmark",
-     "summary": "— Linus Ullmark stopped 18 shots, Michael Amadio had a goal and two assists and Tim Stutzle scored twice as the Ottawa Senators defeated the Tampa Bay Lightning 6-2 on Friday.",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/recap?gameId=401892799",
-     "date": "2026-11-27"
     }
    ],
    "injuries": [
@@ -1912,6 +1913,13 @@
    "game": "Next: Mon Nov 9, 9:30 PM ET vs Philadelphia, Rogers Arena (NBCSP, SN+). Starter not announced.",
    "items": [
     {
+     "title": "Capitals beat the Canucks 4-2 as Cole Hutson posts a goal and an assist",
+     "summary": "— Cole Hutson extended his point streak to seven games with a goal and an assist as the Washington Capitals beat the Vancouver Canucks 4-2 on Monday night.",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/recap?gameId=401892880",
+     "date": "2026-12-08"
+    },
+    {
      "title": "Capitals visit the Canucks after Jenner's 2-goal game",
      "summary": "Washington Capitals (14-13, in the Metropolitan Division) vs. Vancouver Canucks (6-24-2, in the Pacific Division)",
      "source": "ESPN",
@@ -1958,13 +1966,6 @@
      "summary": "Vancouver Canucks (6-21-2, in the Pacific Division) vs. Washington Capitals (12-12, in the Metropolitan Division)",
      "source": "ESPN",
      "url": "http://www.espn.com/nhl/preview?gameId=401892834",
-     "date": "2026-11-30"
-    },
-    {
-     "title": "Morgan Geekie scores in OT, lifting Bruins past Canucks 4-3",
-     "summary": "— Morgan Geekie scored a power-play goal 2:47 into overtime to lift the Boston Bruins to a 4-3 victory over the Vancouver Canucks on Sunday.",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/recap?gameId=401892824",
      "date": "2026-11-30"
     }
    ],
@@ -2118,6 +2119,13 @@
    "game": "Next: Tue Nov 10, 7:00 PM ET at Ottawa Senators, Canadian Tire Centre (MNMT, RDS2, TSN5). Starter not announced.",
    "items": [
     {
+     "title": "Capitals beat the Canucks 4-2 as Cole Hutson posts a goal and an assist",
+     "summary": "— Cole Hutson extended his point streak to seven games with a goal and an assist as the Washington Capitals beat the Vancouver Canucks 4-2 on Monday night.",
+     "source": "ESPN",
+     "url": "http://www.espn.com/nhl/recap?gameId=401892880",
+     "date": "2026-12-08"
+    },
+    {
      "title": "Suspensions, arrests and bans: Sports betting scandals since the repeal of PASPA",
      "summary": "Tracking the latest and noteworthy scandals since the Supreme Court struck down the ban on sports betting.",
      "source": "ESPN",
@@ -2165,19 +2173,11 @@
      "source": "ESPN",
      "url": "http://www.espn.com/nhl/preview?gameId=401892851",
      "date": "2026-12-02"
-    },
-    {
-     "title": "Logan Thompson makes 23 saves, Cole Hutson scores again as Capitals blank Canucks 3-0",
-     "summary": "— Logan Thompson made 23 saves and Cole Hutson's second-period goal was enough to send the Washington Capitals past the Vancouver Canucks 3-0 on Tuesday night.",
-     "source": "ESPN",
-     "url": "http://www.espn.com/nhl/recap?gameId=401892834",
-     "date": "2026-12-02"
     }
    ],
    "injuries": [
     "Jakob Chychrun (upper body, IR)",
-    "Jordan Kyrou (upper body, IR)",
-    "Rasmus Sandin (IR)"
+    "Jordan Kyrou (upper body, IR)"
    ]
   }
  }
